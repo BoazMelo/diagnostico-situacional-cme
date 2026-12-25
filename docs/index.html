@@ -1,0 +1,1669 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Diagnóstico Situacional CME — Auditoria CME RDC 15/2012 | Ferramenta Gratuita</title>
+<meta name="description" content="Diagnóstico situacional gratuito de CME pela RDC 15/2012: auditoria guiada no celular para qualquer profissional, com relatório, matriz SWOT, plano de ação 5W3H e termo de ciência para assinar.">
+<meta name="keywords" content="diagnóstico situacional CME, auditoria CME, RDC 15/2012, centro de material e esterilização, processamento de produtos para saúde, plano de ação 5W3H, matriz SWOT CME">
+<meta name="author" content="Boaz Melo">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Diagnóstico Situacional CME — Auditoria CME RDC 15/2012 | Ferramenta Gratuita">
+<meta property="og:description" content="Diagnóstico situacional gratuito de CME pela RDC 15/2012: auditoria guiada no celular para qualquer profissional, com relatório, matriz SWOT, plano de ação 5W3H e termo de ciência para assinar.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://boazmelo.github.io/diagnostico-situacional-cme/">
+<link rel="canonical" href="https://boazmelo.github.io/diagnostico-situacional-cme/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Diagnóstico CME e Odontológico","applicationCategory":"HealthApplication","operatingSystem":"Web","inLanguage":"pt-BR","author":{"@type":"Person","name":"Boaz Melo"},"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"description":"Diagnóstico situacional guiado para consultórios odontológicos (RDC ANVISA 1.002/2025) e Centros de Material e Esterilização (RDC ANVISA 15/2012), com relatório, matriz SWOT e plano de ação 5W3H."}
+</script>
+<style>
+:root{color-scheme:light dark;
+ --bg:#eef1f6;--surface:#fff;--surface2:#f5f7fb;--ink:#101828;--muted:#5b6b7f;--line:#e2e8f0;
+ --blue:#175cd3;--blue-dark:#1849a9;--blue-soft:#eaf1fe;--btn-bg:#175cd3;--btn-ink:#fff;
+ --ok:#067647;--ok-bg:#e6f4ec;--warn:#b54708;--warn-bg:#fef3e2;--bad:#b42318;--bad-bg:#feecea;
+ --na:#475467;--na-bg:#eaeef3;--pend:#175cd3;--pend-bg:#eaf1fe;--radius:22px;
+ --shadow:0 10px 30px rgba(16,24,40,.08),0 2px 8px rgba(16,24,40,.05);
+ --shadow-lg:0 20px 45px rgba(16,24,40,.16)}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--surface:#141e30;--surface2:#101a2c;--ink:#eef3fa;--muted:#a7b5c8;--line:#263650;
+ --blue:#6ea8fe;--blue-dark:#9cc2ff;--blue-soft:#16294a;--ok:#4ade80;--ok-bg:#0e2f22;--warn:#fdb022;--warn-bg:#3a2a08;
+ --bad:#ff9a8f;--bad-bg:#3d1712;--na:#b8c4d4;--na-bg:#22314a;--pend:#8db4ff;--pend-bg:#16294a;
+ --shadow:0 10px 30px rgba(0,0,0,.35);--shadow-lg:0 20px 45px rgba(0,0,0,.5)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;
+ padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3{font-family:Sora,Manrope,sans-serif;letter-spacing:-.02em}
+button,select,summary{font:inherit;min-height:2.75rem;cursor:pointer}
+input,textarea,select{font:inherit;color:var(--ink)}a{color:var(--blue)}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px 72px}.mono{font-family:"IBM Plex Mono",monospace}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:8px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+/* HERO / primeira tela */
+.hero{color:#fff;padding:26px 0 30px;border-radius:0 0 32px 32px;box-shadow:var(--shadow-lg)}
+.hero .wrap{padding-bottom:0}
+.hero-chooser{background:radial-gradient(600px 300px at 85% -10%,rgba(245,179,1,.35),transparent 60%),radial-gradient(600px 320px at 0% 110%,rgba(4,120,87,.5),transparent 60%),linear-gradient(155deg,#0d2138,#173a5e 60%,#1d4a73)}
+.hero-odonto{background:radial-gradient(600px 300px at 90% -10%,rgba(255,255,255,.25),transparent 60%),linear-gradient(155deg,#7c4d03,#b7791f 55%,#d97706)}
+.hero-cme{background:radial-gradient(600px 300px at 90% -10%,rgba(255,255,255,.22),transparent 60%),linear-gradient(155deg,#064e3b,#047857 55%,#0a9a6c)}
+.tag{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px);padding:6px 13px;border-radius:999px;font-size:.8rem;font-weight:700}
+.hero h1{font-size:clamp(1.75rem,6.5vw,2.7rem);line-height:1.08;margin:14px 0 8px}
+.hero p.lead{font-size:1.02rem;margin:0 0 18px;color:rgba(255,255,255,.92);max-width:640px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.badges span{background:rgba(255,255,255,.95);color:#173a5e;font-weight:800;font-size:.83rem;padding:7px 13px;border-radius:999px}
+.hero-odonto .badges span{color:#7c4d03}.hero-cme .badges span{color:#065f46}
+.hero-links{display:flex;flex-wrap:wrap;gap:10px}
+.hero-links a,.hero-links button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:13px 20px;border-radius:16px;background:#fff;color:#173a5e;font-weight:800;text-decoration:none;border:none;font-size:1rem;box-shadow:0 8px 20px rgba(0,0,0,.18);transition:transform .15s}
+.hero-links a:active,.hero-links button:active{transform:scale(.98)}
+.hero-odonto .hero-links a{background:#f5b301;color:#2b1d00}
+.hero-links a.ghost,.hero-links button{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.55);box-shadow:none}
+.author-line{margin-top:16px;font-size:.9rem;color:rgba(255,255,255,.9)}.author-line a{color:#fff;font-weight:800}
+.hero-info{margin-top:14px;font-size:.9rem;color:rgba(255,255,255,.92)}.hero-info a{color:#fff;font-weight:800}
+
+/* cartões de produto — um toque */
+.big-actions{display:grid;gap:14px;margin-top:4px}
+@media(min-width:700px){.big-actions{grid-template-columns:1fr 1fr}}
+.big-btn{display:flex;align-items:center;gap:15px;text-decoration:none;border-radius:24px;padding:18px;min-height:104px;box-shadow:var(--shadow-lg);transition:transform .15s}
+.big-btn:active{transform:scale(.985)}
+.bb-odonto{background:linear-gradient(140deg,#ffd24d,#f5b301);color:#2b1d00}
+.bb-cme{background:linear-gradient(140deg,#0aa678,#047857);color:#fff}
+.bb-ic{flex:0 0 56px;width:56px;height:56px;border-radius:18px;background:rgba(255,255,255,.35);display:grid;place-items:center}
+.bb-cme .bb-ic{background:rgba(255,255,255,.2)}
+.bb-ic svg{width:32px;height:32px}
+.bb-txt{flex:1;min-width:0}
+.bb-norm{display:block;font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.02em;opacity:.85}
+.bb-title{display:block;font-family:Sora,sans-serif;font-size:1.32rem;font-weight:800;line-height:1.15;margin:2px 0}
+.bb-sub{display:block;font-size:.88rem;font-weight:600;opacity:.92}
+.bb-arrow{flex:0 0 auto;width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.14);display:grid;place-items:center;font-size:1.25rem;font-weight:800}
+.bb-cme .bb-arrow{background:rgba(255,255,255,.22)}
+.trust-row{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:.88rem;font-weight:700;color:rgba(255,255,255,.92)}
+
+/* seções */
+section{margin-top:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+h2{font-size:1.4rem;margin:0 0 8px}h3{font-size:1.05rem;margin:0 0 6px}
+.muted{color:var(--muted)}.small{font-size:.88rem}
+.steps5{display:grid;gap:12px;margin-top:16px}
+@media(min-width:700px){.steps5{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:480px) and (max-width:699px){.steps5{grid-template-columns:1fr 1fr}}
+.steps5>div{background:var(--surface2);border:1px solid var(--line);border-radius:18px;padding:16px}
+.steps5 .n{width:34px;height:34px;border-radius:12px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;font-family:Sora,sans-serif;font-weight:800;margin-bottom:10px}
+.about-grid{display:grid;gap:14px;margin-top:16px}
+@media(min-width:700px){.about-grid{grid-template-columns:1fr 1fr}}
+.about-grid>div{background:var(--surface2);border:1px solid var(--line);border-radius:18px;padding:18px}
+.notice{border:1.5px solid var(--warn);background:var(--warn-bg);border-radius:var(--radius);padding:18px 20px}
+.notice strong{color:var(--warn)}
+.liminar{border:2px solid var(--pend);background:var(--pend-bg);border-radius:var(--radius);padding:18px 20px;margin-top:20px}
+.liminar strong{color:var(--pend)}
+.link-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.link-chips a{display:inline-flex;align-items:center;min-height:50px;padding:11px 17px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none;color:var(--ink)}
+details{background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:4px 18px;margin-top:10px}
+details summary{font-weight:700;padding:13px 0}
+.cross-link{margin-top:20px;padding:18px 20px;border:1.5px dashed var(--line);border-radius:var(--radius);background:var(--surface)}
+footer{margin-top:36px;padding-top:8px}
+footer .links{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+footer .links a{display:inline-flex;align-items:center;min-height:50px;padding:11px 17px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none;color:var(--ink)}
+.resume-box{margin-top:20px;background:var(--surface);border:2px solid var(--btn-bg,var(--blue));border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+
+/* produtos */
+body[data-product="odonto"]{--blue:#9a6206;--blue-dark:#7c4d03;--blue-soft:#fdf0d3;--btn-bg:#f5b301;--btn-ink:#2b1d00}
+body[data-product="cme"]{--blue:#047857;--blue-dark:#065f46;--blue-soft:#d9f2e6;--btn-bg:#047857;--btn-ink:#fff}
+@media(prefers-color-scheme:dark){
+ body[data-product="odonto"]{--blue:#f2c14e;--blue-dark:#ffd97a;--blue-soft:#3a2d0d}
+ body[data-product="cme"]{--blue:#34d399;--blue-dark:#6ee7b7;--blue-soft:#0d2f24}}
+
+/* app / wizard */
+#appMain{padding-top:14px}
+#productBar{position:sticky;top:10px;z-index:30;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:12px 16px;border-radius:18px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);font-weight:800;font-size:.92rem}
+#productBar a{text-decoration:none;white-space:nowrap}
+#wizard{display:none}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 10px}
+.steps span{font-size:.76rem;font-weight:800;padding:6px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--muted)}
+.steps span.on{background:var(--btn-bg,var(--blue));border-color:transparent;color:var(--btn-ink,#fff)}
+.steps span.done{background:var(--ok-bg);border-color:transparent;color:var(--ok)}
+.progress{height:12px;background:var(--surface);border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--btn-bg,var(--blue)),var(--blue));border-radius:999px;width:0;transition:width .45s ease}
+#progressText{margin:8px 2px 0;font-weight:700}
+.wiz-head{margin:22px 0 4px}.wiz-head h2{font-size:clamp(1.35rem,5vw,1.7rem)}
+.block-count{display:inline-block;background:var(--blue-soft);color:var(--blue);font-weight:800;font-size:.8rem;padding:5px 12px;border-radius:999px;margin-bottom:10px}
+label.field{display:block;margin:14px 0}
+label.field>span{display:block;font-weight:800;margin-bottom:7px;font-size:.95rem}
+input[type=text],input[type=date],select,textarea{width:100%;padding:14px 15px;border:1.5px solid var(--line);border-radius:16px;background:var(--surface2);min-height:54px;font-size:1rem;transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-soft);background:var(--surface)}
+textarea{min-height:64px;resize:vertical}
+.grid2{display:grid;gap:0 16px}@media(min-width:640px){.grid2{grid-template-columns:1fr 1fr}}
+.navrow{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+.wiz-nav{position:sticky;bottom:calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:30;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:10px;box-shadow:var(--shadow-lg);margin-top:24px}
+.wiz-nav .btn{padding:14px 10px;white-space:nowrap;min-height:54px}
+.wiz-nav .navrow{margin-top:0}
+.btn{border:none;border-radius:16px;padding:15px 22px;font-weight:800;min-height:56px;font-size:1rem;transition:transform .12s,filter .15s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--btn-bg,var(--blue));color:var(--btn-ink,#fff);flex:1;box-shadow:0 8px 20px rgba(16,24,40,.18)}
+.btn-ghost{background:var(--surface2);color:var(--ink);border:1.5px solid var(--line)}
+.btn-danger-ghost{background:transparent;color:var(--bad);border:1.5px solid var(--bad);width:100%}
+.quit-row{margin-top:14px}
+
+/* itens + status cartões */
+.item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-top:16px;box-shadow:var(--shadow);transition:border-color .2s}
+.item.answered{border-color:var(--ok)}
+.item .ref{font-family:"IBM Plex Mono",monospace;font-size:.76rem;color:var(--blue);font-weight:600;background:var(--blue-soft);padding:4px 10px;border-radius:999px;display:inline-block}
+.item .crit{display:inline-block;background:var(--bad-bg);color:var(--bad);font-size:.74rem;font-weight:800;padding:4px 10px;border-radius:999px;margin-left:7px}
+.item p{margin:12px 0 16px;font-weight:600;font-size:1.02rem;line-height:1.5}
+.status-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(min-width:700px){.status-row{grid-template-columns:repeat(3,1fr)}.status-btn:last-child{grid-column:auto}}
+.status-btn{display:flex;align-items:center;gap:10px;text-align:left;border:2px solid var(--line);background:var(--surface2);color:var(--ink);border-radius:18px;padding:13px 14px;font-weight:800;font-size:.94rem;line-height:1.25;min-height:62px;transition:transform .12s,border-color .15s,background .15s}
+.status-btn:active{transform:scale(.97)}
+.status-btn:last-child{grid-column:1/-1}
+.st-ic{flex:0 0 34px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:1.05rem;font-weight:800;background:var(--na-bg);color:var(--na)}
+.status-btn[data-status=c] .st-ic{background:var(--ok-bg);color:var(--ok)}
+.status-btn[data-status=pc] .st-ic{background:var(--warn-bg);color:var(--warn)}
+.status-btn[data-status=nc] .st-ic{background:var(--bad-bg);color:var(--bad)}
+.status-btn[data-status=pend] .st-ic{background:var(--pend-bg);color:var(--pend)}
+.status-btn.sel-c{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+.status-btn.sel-pc{background:var(--warn-bg);border-color:var(--warn);color:var(--warn)}
+.status-btn.sel-nc{background:var(--bad-bg);border-color:var(--bad);color:var(--bad)}
+.status-btn.sel-na{background:var(--na-bg);border-color:var(--na);color:var(--na)}
+.status-btn.sel-pend{background:var(--pend-bg);border-color:var(--pend);color:var(--pend)}
+.evidence{margin-top:14px;display:block}
+.evidence span{font-size:.86rem;font-weight:800;color:var(--muted);display:block;margin-bottom:6px}
+.evidence textarea{min-height:52px}
+#critAlert{display:none;border:2px solid var(--bad);background:var(--bad-bg);border-radius:var(--radius);padding:18px;margin-top:16px;font-weight:600}
+#critAlert strong{color:var(--bad)}
+
+/* resultados */
+#results{display:none}
+.ring-wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:18px;background:var(--surface2);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.ring{position:relative;width:132px;height:132px;flex:0 0 132px}
+.ring svg{transform:rotate(-90deg)}
+.ring .ring-num{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-family:Sora,sans-serif;font-weight:800;font-size:1.9rem;line-height:1}
+.ring .ring-num small{display:block;font-size:.68rem;color:var(--muted);font-family:Manrope,sans-serif;font-weight:800;margin-top:4px}
+.score-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
+@media(min-width:640px){.score-grid{grid-template-columns:repeat(5,1fr)}}
+.score{border-radius:18px;padding:14px;text-align:center;border:1.5px solid var(--line);background:var(--surface2)}
+.score b{display:block;font-size:1.7rem;font-family:Sora,sans-serif}
+.score span{font-size:.8rem;font-weight:800;color:var(--muted)}
+.score.s-c{background:var(--ok-bg)}.score.s-pc{background:var(--warn-bg)}.score.s-nc{background:var(--bad-bg)}
+.score.s-na{background:var(--na-bg)}.score.s-pend{background:var(--pend-bg)}
+.alert-box{border:2px solid var(--bad);background:var(--bad-bg);border-radius:var(--radius);padding:18px 20px;margin-top:16px}
+.alert-box h3{color:var(--bad)}
+.block-index{margin-top:16px;display:grid;gap:12px}
+.block-index .row{display:grid;grid-template-columns:1fr auto;gap:5px 12px;align-items:center;font-size:.92rem;font-weight:600}
+.block-index .bar{grid-column:1/-1;height:11px;background:var(--surface2);border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.block-index .bar i{display:block;height:100%;background:var(--btn-bg,var(--blue));border-radius:999px;transition:width .6s ease}
+table.report{width:100%;border-collapse:collapse;margin-top:12px;font-size:.92rem}
+table.report th,table.report td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+table.report th{background:var(--surface2)}
+.pill{display:inline-block;font-size:.78rem;font-weight:800;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.pill-c{background:var(--ok-bg);color:var(--ok)}.pill-pc{background:var(--warn-bg);color:var(--warn)}
+.pill-nc{background:var(--bad-bg);color:var(--bad)}.pill-na{background:var(--na-bg);color:var(--na)}
+.pill-pend{background:var(--pend-bg);color:var(--pend)}
+@media(max-width:639px){table.report thead{display:none}
+ table.report tr{display:block;border:1px solid var(--line);border-radius:16px;margin-bottom:10px;padding:8px 6px;background:var(--surface)}
+ table.report td{display:block;border:none;padding:5px 10px}}
+.swot{display:grid;gap:14px;margin-top:14px}@media(min-width:640px){.swot{grid-template-columns:1fr 1fr}}
+.swot label{display:block;font-weight:800;margin-bottom:7px}.swot textarea{min-height:140px}
+.plan-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-top:14px;box-shadow:var(--shadow)}
+.plan-card .horizon{display:inline-block;background:var(--blue-soft);color:var(--blue);font-size:.8rem;font-weight:800;padding:5px 12px;border-radius:999px}
+.plan-grid{display:grid;gap:0 14px}@media(min-width:640px){.plan-grid{grid-template-columns:1fr 1fr}}
+.sign{margin-top:30px;display:grid;gap:36px}@media(min-width:640px){.sign{grid-template-columns:1fr 1fr}}
+.sign div{border-top:1.5px solid var(--ink);padding-top:8px;font-size:.9rem}
+.export-grid{display:grid;gap:12px;margin-top:16px}@media(min-width:640px){.export-grid{grid-template-columns:1fr 1fr}}
+.export-btn{display:flex;flex-direction:column;align-items:flex-start;gap:5px;text-align:left;border-radius:20px;padding:18px;min-height:96px;width:100%;border:2px solid var(--line);background:var(--surface2);color:var(--ink)}
+.export-btn b{font-size:1.12rem;font-family:Sora,sans-serif}
+.export-btn span{font-size:.9rem;color:var(--muted);font-weight:600}
+.export-pdf{background:var(--btn-bg,var(--blue));color:var(--btn-ink,#fff);border-color:transparent;box-shadow:0 10px 24px rgba(16,24,40,.2)}
+.export-pdf span{color:inherit;opacity:.92}
+.example-banner{border:2px dashed var(--warn);background:var(--warn-bg);border-radius:var(--radius);padding:16px 18px;margin-bottom:16px;font-weight:600}
+.cta-insta{border:2px solid var(--blue);background:var(--blue-soft);border-radius:var(--radius);padding:20px;margin-top:18px}
+.cta-insta a{display:inline-flex;align-items:center;min-height:54px;padding:13px 20px;border-radius:16px;background:var(--btn-bg,var(--blue));color:var(--btn-ink,#fff);font-weight:800;text-decoration:none;margin-top:12px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(104px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:var(--ink);color:var(--bg);padding:14px 20px;border-radius:16px;font-weight:700;display:none;z-index:60;max-width:92vw;width:max-content;text-align:center;box-shadow:var(--shadow-lg)}
+@media(max-width:639px){.wrap{padding:0 14px 60px}.card{padding:18px}.hero{padding:20px 0 24px}
+ .hero-links a,.hero-links button{width:100%}.btn{width:100%}.wiz-nav .btn{flex:1 1 auto;width:auto}
+ .wiz-nav #btnNext{flex:1.6}.ring-wrap{justify-content:center;text-align:center}}
+@media print{.navrow,.no-print,#productBar,#wizard,.toast,.wiz-nav{display:none!important}
+ body{background:#fff;color:#000}
+ body.has-print-doc #view-chooser,body.has-print-doc #view-odonto,body.has-print-doc #view-cme,body.has-print-doc #results{display:none!important}
+ body.has-print-doc #appMain{display:block!important}body.has-print-doc #printDoc{display:block!important}
+ .wrap{max-width:none;padding:0}}
+#printDoc{display:none}
+</style>
+<script>if(!location.hash){history.replaceState(null,"","#/cme");}</script>
+</head>
+<body>
+
+<div id="view-chooser">
+<header class="hero hero-chooser">
+  <div class="wrap">
+    <span class="tag">Gratuito · sem cadastro · direto do celular</span>
+    <h1>Diagnóstico Odontológico e de CME</h1>
+    <p class="lead">Autoinspeção guiada, um toque por resposta. Escolha o seu serviço e comece agora:</p>
+    <nav class="big-actions" aria-label="Escolha o diagnóstico">
+      <a class="big-btn bb-odonto" href="#/odontologico">
+        <span class="bb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5c-1.2-1.3-2.8-2-4.5-1.7C5 4.2 3.6 6 3.8 8.6c.1 1.7.8 3 1.2 4.6.4 1.8.6 3.7 1 5.5.2 1 .6 2.3 1.7 2.3 1.4 0 1.5-1.9 1.9-3.1.3-1 .8-2.2 2.4-2.2s2.1 1.2 2.4 2.2c.4 1.2.5 3.1 1.9 3.1 1.1 0 1.5-1.3 1.7-2.3.4-1.8.6-3.7 1-5.5.4-1.6 1.1-2.9 1.2-4.6.2-2.6-1.2-4.4-3.7-4.8-1.7-.3-3.3.4-4.5 1.7z"/></svg></span>
+        <span class="bb-txt"><span class="bb-norm">RDC ANVISA 1.002/2025 · ROI ANVISA · 51 INDICADORES</span>
+        <span class="bb-title">Diagnóstico Odontológico</span>
+        <span class="bb-sub">Dentista, ASB/TSB e gestor de consultório ou clínica</span></span>
+        <span class="bb-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="big-btn bb-cme" href="#/cme">
+        <span class="bb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 2.5v5c0 4.8-3 8.4-7 10-4-1.6-7-5.2-7-10v-5L12 3z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span>
+        <span class="bb-txt"><span class="bb-norm">RDC ANVISA 15/2012 · 7 BLOCOS · 39 ITENS</span>
+        <span class="bb-title">Diagnóstico de CME</span>
+        <span class="bb-sub">Enfermeiro, técnico e gestor de Central de Material e Esterilização</span></span>
+        <span class="bb-arrow" aria-hidden="true">→</span>
+      </a>
+    </nav>
+    <div class="trust-row"><span>✓ Grátis</span><span>✓ Sem cadastro</span><span>✓ Salva sozinho no aparelho</span><span>✓ PDF e Word no final</span></div>
+    <p class="author-line">Criação de <strong>Boaz Melo</strong>, enfermeiro e RT da UCEM de Marília/SP · <a href="https://www.instagram.com/enf.boazmelo/" target="_blank" rel="noopener">Instagram @enf.boazmelo</a></p>
+  </div>
+</header>
+<main class="wrap">
+  <section class="card" aria-labelledby="h-como">
+    <h2 id="h-como">Como usar — em 5 passos</h2>
+    <div class="steps5">
+        <div><div class="n">1</div><h3>Escolha o produto</h3><p class="muted small">Consultório odontológico (dourado) ou CME (verde). Um toque e começa — sem cadastro.</p></div>
+        <div><div class="n">2</div><h3>Identifique o serviço</h3><p class="muted small">Nome, município, data, avaliador e responsável técnico. Depois a triagem classifica o seu caso.</p></div>
+        <div><div class="n">3</div><h3>Responda bloco a bloco</h3><p class="muted small">Conforme, parcial, não conforme, não se aplica ou pendente. Anote a evidência que viu no local.</p></div>
+        <div><div class="n">4</div><h3>Gere os 3 documentos</h3><p class="muted small">Relatório de diagnóstico, matriz SWOT editável e plano de ação 5W3H por prazo.</p></div>
+        <div><div class="n">5</div><h3>Exporte e assine</h3><p class="muted small"><strong>PDF</strong> para imprimir e assinar. <strong>Word</strong> para editar antes. Ou copie o texto.</p></div>
+      </div>
+    <p class="small muted" style="margin-top:14px"><strong>Trava anti-invenção:</strong> item sem resposta nunca é presumido conforme. Ele entra no relatório como <em>“Pendente de verificação in loco”</em>. Nada é enviado para servidor: o progresso é <strong>salvo automaticamente neste aparelho</strong> — feche e continue depois de onde parou. Exporte no final para guardar ou compartilhar.</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-quem">
+    <h2 id="h-quem">Quem somos e por que usar</h2>
+    <div class="about-grid">
+      <div>
+        <h3>Quem é o enfermeiro</h3>
+        <p class="muted small"><strong>Boaz Melo</strong> é enfermeiro, responsável técnico da <strong>UCEM</strong> (Unidade Central de Esterilização de Materiais) da rede municipal de saúde de Marília/SP e consultor em CME e biossegurança para consultórios. Os métodos destes diagnósticos são <strong>criação original dele</strong>, nascidos da prática: visitas técnicas, auditorias e a rotina real de quem responde pelo processamento de materiais. Contato: <a href="https://www.instagram.com/enf.boazmelo/" target="_blank" rel="noopener">Instagram @enf.boazmelo</a>.</p>
+      </div>
+      <div>
+        <h3>Por que usar</h3>
+        <p class="muted small">Porque prazo de adequação e visita da Vigilância Sanitária não esperam. Dentista e ASB precisam se adequar à <strong>RDC 1.002/2025</strong> sem saber por onde começar; enfermeiro que assume uma CME precisa saber o que herdou; gestor precisa de plano, não de opinião. Aqui você sai com <strong>relatório, SWOT e plano 5W3H</strong> prontos para revisar e assinar — de graça, sem cadastro e sem inteligência artificial.</p>
+      </div>
+      <div>
+        <h3>Por que foi criado</h3>
+        <p class="muted small">Muito profissional competente não tem acesso a consultoria nem a ferramentas de inteligência artificial — mas tem um celular. O projeto existe para que <strong>qualquer profissional</strong>, em qualquer município, consiga fazer um diagnóstico situacional sério, com norma citada item a item e sem inventar conformidade onde não houve verificação.</p>
+      </div>
+      <div>
+        <h3>A ideia do projeto no GitHub</h3>
+        <p class="muted small">Os dois métodos são <strong>abertos e gratuitos</strong> (licença MIT), publicados no GitHub para a comunidade usar, estudar e melhorar. Se a ferramenta ajudou o seu serviço, <strong>deixe uma estrela ⭐</strong> nos repositórios: é assim que outros profissionais encontram o projeto.</p>
+      </div>
+    </div>
+    <div class="link-chips">
+      <a href="https://github.com/BoazMelo/diagnostico-odontologico-rdc-1002-anvisa" target="_blank" rel="noopener">★ GitHub: diagnóstico odontológico RDC 1.002</a>
+      <a href="https://github.com/BoazMelo/diagnostico-situacional-cme" target="_blank" rel="noopener">★ GitHub: diagnóstico situacional CME</a>
+      <a href="https://www.instagram.com/enf.boazmelo/" target="_blank" rel="noopener">Instagram @enf.boazmelo</a>
+    </div>
+  </section>
+
+  <section class="notice" role="note">
+    <strong>Aviso de responsabilidade:</strong> ferramentas de apoio e estruturação. Não substituem a inspeção no local (<em>in loco</em>), as normas oficiais vigentes nem o julgamento do responsável técnico. O relatório deve ser revisado, corrigido e assinado pelo responsável técnico antes de qualquer uso oficial. <span lang="en">English version coming soon.</span>
+  </section>
+  <footer>
+    <p class="muted small"><strong>Boaz Melo</strong> — enfermeiro, responsável técnico da UCEM de Marília/SP, consultor em CME e biossegurança para consultórios. Métodos de criação original do autor, abertos e gratuitos (licença MIT).</p>
+  <p class="small" style="margin-top:14px"><strong>Conheça também:</strong> <a href="https://boazmelo.github.io/diagnostico-odontologico-rdc-1002-anvisa/">Diagnóstico Odontológico RDC 1.002/2025</a> — ferramenta gratuita irmã desta, para consultórios odontológicos.</p>
+    </footer>
+</main>
+</div>
+
+<div id="view-odonto" hidden>
+<header class="hero hero-odonto">
+  <div class="wrap">
+    <span class="tag">Produto 1 · Odontologia · gratuito e sem cadastro</span>
+    <h1>Diagnóstico Odontológico — RDC 1.002/2025</h1>
+    <p class="lead">Faça o diagnóstico situacional do seu consultório ou clínica odontológica respondendo bloco a bloco. No final, a ferramenta monta o <strong>relatório</strong>, a <strong>matriz SWOT</strong> e o <strong>plano de ação 5W3H</strong> para revisão e assinatura do responsável técnico.</p>
+    <div class="badges"><span>RDC ANVISA 1.002/2025</span><span>ROI Anvisa v1.2 · 51 indicadores</span><span>⏱ 25–40 min</span></div>
+    <div class="hero-links">
+      <a href="#iniciar-odonto" data-start="odonto">Começar o diagnóstico odontológico ↓</a>
+      <button type="button" data-example="odonto">Ver exemplo preenchido</button>
+      <a class="ghost" href="#/">← Todos os produtos</a>
+    </div>
+    <p class="hero-info">Normas conferidas em <strong>dezembro de 2026</strong> · <a href="https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&cod_menu=1696&cod_modulo=134&num_ato=00001002&seq_ato=000&sgl_orgao=RDC%2FDC%2FANVISA%2FMS&sgl_tipo=RDC&vlr_ano=2025" target="_blank" rel="noopener">Texto oficial da RDC 1.002/2025 (AnvisaLegis) ↗</a> · O progresso é salvo automaticamente neste aparelho.</p>
+    <p class="author-line">Criação original de <strong>Boaz Melo</strong> — enfermeiro, RT da UCEM de Marília/SP e consultor em CME e biossegurança para consultórios. <a href="https://www.instagram.com/enf.boazmelo/" target="_blank" rel="noopener">Instagram @enf.boazmelo</a></p>
+  </div>
+</header>
+<main class="wrap">
+    <div class="resume-box" id="resume-odonto" hidden></div>
+    <section class="liminar" role="note">
+      <strong>⚖ Aviso da liminar (13/12/2026) — leia antes de começar:</strong> decisão judicial suspendeu o <strong>Capítulo III (arts. 13 a 42) da RDC 1.002/2025</strong> para serviços odontológicos <strong>já em funcionamento e regularizados</strong>. Pela orientação da Anvisa de <strong>18/12/2026</strong>, esses serviços devem marcar <strong>“Não se aplica” nos itens 14 a 27 do ROI</strong> (estrutura física) — a ferramenta tem um botão que faz isso de uma vez na triagem. <strong>Serviços novos</strong> (ou não regularizados) respondem a todos os 51 indicadores normalmente. Na dúvida sobre o seu caso, confirme com a Vigilância Sanitária local.
+    </section>
+
+    <section class="card" aria-label="Como funciona">
+      <h2>Como funciona</h2>
+      <div class="steps5">
+        <div><div class="n">1</div><h3>Escolha o produto</h3><p class="muted small">Consultório odontológico (dourado) ou CME (verde). Um toque e começa — sem cadastro.</p></div>
+        <div><div class="n">2</div><h3>Identifique o serviço</h3><p class="muted small">Nome, município, data, avaliador e responsável técnico. Depois a triagem classifica o seu caso.</p></div>
+        <div><div class="n">3</div><h3>Responda bloco a bloco</h3><p class="muted small">Conforme, parcial, não conforme, não se aplica ou pendente. Anote a evidência que viu no local.</p></div>
+        <div><div class="n">4</div><h3>Gere os 3 documentos</h3><p class="muted small">Relatório de diagnóstico, matriz SWOT editável e plano de ação 5W3H por prazo.</p></div>
+        <div><div class="n">5</div><h3>Exporte e assine</h3><p class="muted small"><strong>PDF</strong> para imprimir e assinar. <strong>Word</strong> para editar antes. Ou copie o texto.</p></div>
+      </div>
+      <p class="small muted" style="margin-top:16px"><strong>Trava anti-invenção:</strong> item sem resposta nunca é presumido conforme. Ele entra no relatório como <em>“Pendente de verificação in loco”</em> — do jeito que um diagnóstico sério deve ser.</p>
+    </section>
+    <section class="notice" role="note">
+      <strong>Aviso de responsabilidade:</strong> esta é uma ferramenta de apoio e estruturação. Ela <strong>não substitui</strong> a inspeção no local (<em>in loco</em>), as normas oficiais vigentes nem o julgamento do responsável técnico. O relatório gerado deve ser revisado, corrigido e assinado pelo responsável técnico antes de qualquer uso oficial (Vigilância Sanitária, conselho profissional ou gestão).
+    </section>
+
+    <section class="card" aria-labelledby="h-sobre-odonto">
+      <h2 id="h-sobre-odonto">Sobre o Diagnóstico Odontológico</h2>
+      <p>Quem regula o serviço odontológico é a <strong>RDC ANVISA nº 1.002/2025</strong> (Boas Práticas de Funcionamento para Serviços de Assistência Odontológica). Este produto incorpora os <strong>51 indicadores do Roteiro Objetivo de Inspeção (ROI) de Odontologia da Anvisa, versão 1.2 (ago/2026)</strong> — a mesma régua da inspeção sanitária — agrupados em 8 blocos, com o artigo de cada indicador e marcação dos itens críticos do ROI. É a sua <strong>autoinspeção</strong> antes da visita do fiscal. <a href="https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/projeto-de-melhoria-do-processo-de-inspecao-sanitaria-em-servicos-de-saude-e-de-interesse-para-a-saude/harmonizacao-de-roteiros-objetivos-de-inspecao-roi/confira-os-materiais-disponibilizados-roi-planilhas-sintese-e-links-de-limesurvey/roteiro-objetivo-de-inspecao-odontologia-versao-1-2.pdf/@@display-file/file" target="_blank" rel="noopener">Fonte oficial: ROI de Odontologia v1.2 (Anvisa) ↗</a></p>
+      <p><strong>Liminar de 13/12/2026:</strong> o Capítulo III (arts. 13 a 42) está suspenso para serviços já em funcionamento regularizados; pela orientação Anvisa de 18/12/2026, esses serviços marcam “Não se aplica” nos itens 14 a 27 do ROI. Serviços novos cumprem tudo. Normas correlatas citadas no ROI: RDC 63/2011, RDC 36/2013, RDC 611/2022, RDC 222/2018 e NR-32.</p>
+      <h3>O que você recebe no final</h3>
+      <p>Três documentos estruturados para revisão e assinatura do responsável técnico: <strong>(1)</strong> relatório de diagnóstico situacional por bloco, com fato, norma e status de cada item; <strong>(2)</strong> matriz SWOT (FOFA) sanitária editável; <strong>(3)</strong> plano de ação 5W3H dividido em imediato (0–30 dias), curto/médio prazo (31–90 dias) e longo prazo (+90 dias).</p>
+      <details><summary>Preciso pagar ou fazer cadastro?</summary><p>Não. É gratuito, aberto e não pede cadastro. O progresso é salvo automaticamente neste aparelho (você pode fechar e continuar depois) e nada é enviado para servidor. Ao final, exporte em PDF ou Word para guardar.</p></details>
+      <details><summary>O que significa “Pendente de verificação in loco”?</summary><p>Significa que o item não foi verificado no local. Pela trava anti-invenção do método, nada é presumido conforme: o que você não viu entra como pendente, para ser confirmado em visita.</p></details>
+      <details><summary>Posso protocolar o relatório direto na Vigilância Sanitária?</summary><p>Não sem revisão. O relatório é um rascunho estruturado: o responsável técnico deve conferir cada item no local, corrigir o que for preciso e assinar antes de qualquer protocolo oficial.</p></details>
+    </section>
+    <div class="cross-link"><strong>Você trabalha em CME, não em consultório?</strong> O diagnóstico de CME é outro produto, com norma e fluxo próprios: <a href="#/cme">Diagnóstico Situacional de CME (RDC 15/2012) →</a></div>
+    <footer>
+      <h2 style="font-size:1.15rem">Autor e contato</h2>
+      <p class="muted"><strong>Boaz Melo</strong> — enfermeiro, responsável técnico da UCEM de Marília/SP, consultor em CME e biossegurança para consultórios. Método de criação original do autor, publicado de forma aberta e gratuita. Contato preferencial pelo Instagram.</p>
+      <div class="links">
+        <a href="https://www.instagram.com/enf.boazmelo/" target="_blank" rel="noopener">Instagram @enf.boazmelo</a>
+        <a href="https://github.com/BoazMelo/diagnostico-odontologico-rdc-1002-anvisa" target="_blank" rel="noopener">★ GitHub: diagnóstico odontológico RDC 1.002</a>
+      </div>
+      <p class="small muted">Se esta ferramenta ajudou o seu serviço, deixe uma estrela no repositório do GitHub — isso ajuda outros profissionais a encontrá-la. Licença MIT.</p>
+    <p class="small" style="margin-top:14px"><strong>Conheça também:</strong> <a href="https://boazmelo.github.io/diagnostico-odontologico-rdc-1002-anvisa/">Diagnóstico Odontológico RDC 1.002/2025</a> — ferramenta gratuita irmã desta, para consultórios odontológicos.</p>
+    </footer>
+</main>
+</div>
+
+<div id="view-cme" hidden>
+<header class="hero hero-cme">
+  <div class="wrap">
+    <span class="tag">Produto 2 · CME / Enfermagem · gratuito e sem cadastro</span>
+    <h1>Diagnóstico Situacional de CME — RDC 15/2012</h1>
+    <p class="lead">Faça o diagnóstico situacional da sua Central de Material e Esterilização respondendo bloco a bloco. No final, a ferramenta monta o <strong>relatório</strong>, a <strong>matriz SWOT</strong> e o <strong>plano de ação 5W3H</strong> para revisão e assinatura do enfermeiro responsável técnico.</p>
+    <div class="badges"><span>RDC ANVISA 15/2012</span><span>7 blocos · 39 itens</span><span>⏱ Tempo estimado: 20–35 min</span></div>
+    <div class="hero-links">
+      <a href="#iniciar-cme" data-start="cme">Começar o diagnóstico de CME ↓</a>
+      <button type="button" data-example="cme">Ver exemplo preenchido</button>
+      <a class="ghost" href="#/">← Todos os produtos</a>
+    </div>
+    <p class="hero-info">Normas conferidas em <strong>dezembro de 2026</strong> · <a href="https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2012/rdc0015_15_03_2012.html" target="_blank" rel="noopener">Texto oficial da RDC 15/2012 (Ministério da Saúde) ↗</a> · O progresso é salvo automaticamente neste aparelho.</p>
+    <p class="author-line">Criação original de <strong>Boaz Melo</strong> — enfermeiro, RT da UCEM de Marília/SP e consultor em CME e biossegurança. <a href="https://www.instagram.com/enf.boazmelo/" target="_blank" rel="noopener">Instagram @enf.boazmelo</a></p>
+  </div>
+</header>
+<main class="wrap">
+    <div class="resume-box" id="resume-cme" hidden></div>
+    <section class="card" aria-label="Como funciona">
+      <h2>Como funciona</h2>
+      <div class="steps5">
+        <div><div class="n">1</div><h3>Escolha o produto</h3><p class="muted small">Consultório odontológico (dourado) ou CME (verde). Um toque e começa — sem cadastro.</p></div>
+        <div><div class="n">2</div><h3>Identifique o serviço</h3><p class="muted small">Nome, município, data, avaliador e responsável técnico. Depois a triagem classifica o seu caso.</p></div>
+        <div><div class="n">3</div><h3>Responda bloco a bloco</h3><p class="muted small">Conforme, parcial, não conforme, não se aplica ou pendente. Anote a evidência que viu no local.</p></div>
+        <div><div class="n">4</div><h3>Gere os 3 documentos</h3><p class="muted small">Relatório de diagnóstico, matriz SWOT editável e plano de ação 5W3H por prazo.</p></div>
+        <div><div class="n">5</div><h3>Exporte e assine</h3><p class="muted small"><strong>PDF</strong> para imprimir e assinar. <strong>Word</strong> para editar antes. Ou copie o texto.</p></div>
+      </div>
+      <p class="small muted" style="margin-top:16px"><strong>Trava anti-invenção:</strong> item sem resposta nunca é presumido conforme. Ele entra no relatório como <em>“Pendente de verificação in loco”</em> — do jeito que um diagnóstico sério deve ser.</p>
+    </section>
+    <section class="notice" role="note">
+      <strong>Aviso de responsabilidade:</strong> esta é uma ferramenta de apoio e estruturação. Ela <strong>não substitui</strong> a inspeção no local (<em>in loco</em>), as normas oficiais vigentes nem o julgamento do responsável técnico. O relatório gerado deve ser revisado, corrigido e assinado pelo responsável técnico antes de qualquer uso oficial (Vigilância Sanitária, conselho profissional ou gestão).
+    </section>
+
+    <section class="card" aria-labelledby="h-sobre-cme">
+      <h2 id="h-sobre-cme">Sobre o Diagnóstico Situacional de CME</h2>
+      <p>Este produto segue a <strong>RDC ANVISA nº 15/2012</strong>, diferenciando CME Classe I e Classe II, e cruza a Resolução COFEN nº 727/2023 (atribuições do enfermeiro responsável técnico), a NR-32, a RDC 222/2018 e diretrizes SOBECC. Além da conformidade, avalia performance operacional: gargalos, retrabalho (pacotes molhados, rasgados ou vencidos) e capacidade versus demanda — útil na assunção de responsabilidade técnica, em auditoria interna ou na preparação para a Vigilância Sanitária.</p>
+      <h3>O que você recebe no final</h3>
+      <p>Três documentos estruturados para revisão e assinatura do responsável técnico: <strong>(1)</strong> relatório de diagnóstico situacional por bloco, com fato, norma e status de cada item; <strong>(2)</strong> matriz SWOT (FOFA) sanitária editável; <strong>(3)</strong> plano de ação 5W3H dividido em imediato (0–30 dias), curto/médio prazo (31–90 dias) e longo prazo (+90 dias).</p>
+      <details><summary>Preciso pagar ou fazer cadastro?</summary><p>Não. É gratuito, aberto e não pede cadastro. O progresso é salvo automaticamente neste aparelho (você pode fechar e continuar depois) e nada é enviado para servidor. Ao final, exporte em PDF ou Word para guardar.</p></details>
+      <details><summary>O que significa “Pendente de verificação in loco”?</summary><p>Significa que o item não foi verificado no local. Pela trava anti-invenção do método, nada é presumido conforme: o que você não viu entra como pendente, para ser confirmado em visita.</p></details>
+      <details><summary>Serve para CME Classe I e Classe II?</summary><p>Sim. A triagem classifica a sua CME e os itens exclusivos da Classe II (como barreira física e lavadora ultrassônica para canulados) indicam quando marcar “Não se aplica”.</p></details>
+    </section>
+    <div class="cross-link"><strong>Você trabalha em consultório odontológico?</strong> O diagnóstico odontológico é outro produto, com norma e fluxo próprios: <a href="https://boazmelo.github.io/diagnostico-odontologico-rdc-1002-anvisa/">Diagnóstico Odontológico (RDC 1.002/2025) →</a></div>
+    <footer>
+      <h2 style="font-size:1.15rem">Autor e contato</h2>
+      <p class="muted"><strong>Boaz Melo</strong> — enfermeiro, responsável técnico da UCEM de Marília/SP, consultor em CME e biossegurança para consultórios. Método de criação original do autor, publicado de forma aberta e gratuita. Contato preferencial pelo Instagram.</p>
+      <div class="links">
+        <a href="https://www.instagram.com/enf.boazmelo/" target="_blank" rel="noopener">Instagram @enf.boazmelo</a>
+        <a href="https://github.com/BoazMelo/diagnostico-situacional-cme" target="_blank" rel="noopener">★ GitHub: diagnóstico situacional CME</a>
+      </div>
+      <p class="small muted">Se esta ferramenta ajudou o seu serviço, deixe uma estrela no repositório do GitHub — isso ajuda outros profissionais a encontrá-la. Licença MIT.</p>
+    <p class="small" style="margin-top:14px"><strong>Conheça também:</strong> <a href="https://boazmelo.github.io/diagnostico-odontologico-rdc-1002-anvisa/">Diagnóstico Odontológico RDC 1.002/2025</a> — ferramenta gratuita irmã desta, para consultórios odontológicos.</p>
+    </footer>
+</main>
+</div>
+
+<main class="wrap" id="appMain" hidden>
+  <div id="productBar" class="no-print"><span id="productBarName"></span><a href="#/" id="productBarBack">← Trocar de produto</a></div>
+<!-- ======= WIZARD ======= -->
+  <div id="wizard" aria-live="polite">
+    <div class="steps" id="steps"></div>
+    <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+    <p class="small muted" id="progressText"></p>
+    <div id="critAlert" role="alert"></div>
+    <div id="wizardBody"></div>
+    <div class="wiz-nav no-print"><div class="navrow">
+      <button type="button" class="btn btn-ghost" id="btnBack">← Voltar</button>
+      <button type="button" class="btn btn-primary" id="btnNext">Continuar →</button>
+    </div></div>
+    <div class="quit-row no-print">
+      <button type="button" class="btn btn-danger-ghost" id="btnQuit">Salvar e sair (continuo depois)</button>
+    </div>
+  </div>
+
+  <!-- ======= RESULTS ======= -->
+  <div id="results"></div>
+  <div id="printDoc" aria-hidden="true"></div>
+
+  </main>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+"use strict";
+/* ============================================================
+   i18n-ready: todos os textos da interface ficam em STRINGS.
+   Para traduzir, basta adicionar STRINGS.en / STRINGS.es etc.
+   (English version coming soon.)
+   ============================================================ */
+var STRINGS = {
+  "pt-BR": {
+    status: { c:"Conforme", pc:"Parcialmente conforme", nc:"Não conforme", na:"Não se aplica", pend:"Pendente de verificação in loco" },
+    statusShort: { c:"C", pc:"PC", nc:"NC", na:"NA", pend:"Pendente" },
+    evidence: "Evidência / observação (o que você viu no local)",
+    evidencePh: "Ex.: vi na visita de hoje; foto registrada; documento apresentado…",
+    critical: "Risco crítico",
+    identify: "Identificação do serviço",
+    triage: "Triagem / classificação",
+    results: "Resultado",
+    copied: "Relatório copiado. Cole onde quiser (WhatsApp, e-mail, documento).",
+    downloaded: "Arquivo do relatório baixado."
+  }
+};
+var L = STRINGS["pt-BR"];
+
+/* ---------- Dados dos módulos (base: repositórios públicos do autor) ---------- */
+var MODULES = {
+odonto: {
+  id:"odonto", title:"Diagnóstico odontológico", norm:"RDC ANVISA nº 1.002/2025",
+  repo:"https://github.com/BoazMelo/diagnostico-odontologico-rdc-1002-anvisa",
+  triage:[
+    {key:"situacao", label:"Situação do serviço (liminar de 13/12/2026)", options:[
+      "Já em funcionamento e regularizado (itens 14 a 27 do ROI = “Não se aplica”)",
+      "Serviço novo ou ainda não regularizado (responder todos os 51 indicadores)",
+      "Não sei — vou confirmar com a Vigilância Sanitária local"]},
+    {key:"modalidade", label:"Modalidade e tipologia do serviço", options:[
+      "Consultório individual Classe I (convencional ou sedação inalatória)",
+      "Consultório individual Classe II (sedação endovenosa)",
+      "Consultório odontológico coletivo (múltiplas cadeiras / clínica-escola / SUS)",
+      "Centro cirúrgico odontológico (CCO)",
+      "Atendimento extraestabelecimento (móvel, portátil, escolar)"]},
+    {key:"natureza", label:"Natureza e porte", options:[
+      "Clínica privada — até 2 consultórios","Clínica privada — 3 ou mais consultórios",
+      "Serviço público / SUS (UBS, USF, CEO)","Instituição de ensino (clínica-escola)"]},
+    {key:"processamento", label:"Modelo de processamento de materiais", options:[
+      "Próprio (minicentral / CME interna)","Terceirizado (empresa processadora)",
+      "Centralizado (CME/UCEM municipal ou da rede)"]},
+    {key:"objetivo", label:"Objetivo desta avaliação", options:[
+      "Adequação à RDC 1.002/2025","Preparação para a Vigilância Sanitária",
+      "Assunção de responsabilidade técnica (RT)","Consultoria externa"]}
+  ],
+  blocks:[
+      {
+            "title": "Bloco 1 — Governança e documentos (ROI 1 a 5)",
+            "items": [
+                  {
+                        "t": "ROI 1 — Licença Sanitária atualizada, concedida pela autoridade sanitária competente e afixada em local visível ao público.",
+                        "ref": "ROI 1 · Art. 8º RDC 1.002/2025 · Art. 10 RDC 63/2011"
+                  },
+                  {
+                        "t": "ROI 2 — Cirurgião-dentista legalmente habilitado designado como Responsável Técnico (RT); havendo mais de um cirurgião-dentista, há RT substituto.",
+                        "ref": "ROI 2 · Arts. 5º e 7º RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 3 — Série de Documentos de Boas Práticas de Funcionamento (SDBPF) implementada: acessível à equipe e à autoridade sanitária, adaptada à realidade do serviço, formalmente aprovada/assinada pelo responsável legal e revisada no mínimo a cada 2 anos.",
+                        "ref": "ROI 3 · Arts. 110 e 111 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 4 — Conteúdo da SDBPF completo (16 itens): PBA aprovado, gestão de RH, educação permanente, contratos de terceirizados, monitoramento da água, controle de pragas, manutenção predial, PGTS, PGRSS, POP de processamento com rastreabilidade, limpeza/desinfecção, PSP, higiene das mãos, protocolo de acidentes, urgências e PP-IRAS.",
+                        "ref": "ROI 4 · Art. 113 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 5 — Capacitação admissional e periódica de todos os profissionais sobre rotinas, protocolos e POPs da SDBPF, com registro (data, horário, carga horária, conteúdo, instrutor e participantes).",
+                        "ref": "ROI 5 · Art. 114 RDC 1.002/2025 · Arts. 32 e 33 RDC 63/2011"
+                  }
+            ]
+      },
+      {
+            "title": "Bloco 2 — Segurança do paciente, EPI e urgência (ROI 6 a 9 e 46)",
+            "items": [
+                  {
+                        "t": "ROI 6 — EPIs disponibilizados a toda a equipe, compatíveis com os processos e com a NR-32, com CA e registro de entrega; EPI de paciente regularizado na Anvisa; na radiografia intraoral, vestimenta plumbífera (tronco, tireoide e gônadas) por equipamento.",
+                        "ref": "ROI 6 · Arts. 108, 142 §2º e 178 RDC 1.002/2025 · NR-32",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 7 — Núcleo de Segurança do Paciente (NSP) formalmente constituído e Plano de Segurança do Paciente (PSP) implantado, com protocolos e capacitação da equipe. Exceto serviço com apenas um consultório individual — nesse caso, marque “Não se aplica”.",
+                        "ref": "ROI 7 · Arts. 117 e 118 RDC 1.002/2025 · RDC 36/2013"
+                  },
+                  {
+                        "t": "ROI 8 — Plano de Prevenção e Controle de Infecções (PP-IRAS) parte da SDBPF, com ações implementadas no serviço.",
+                        "ref": "ROI 8 · Arts. 111, 113, 114 e 119 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 9 — Vigilância e notificação de eventos adversos ao SNVS até o 15º dia útil do mês subsequente; óbito e surtos infecciosos notificados em até 24 horas.",
+                        "ref": "ROI 9 · Arts. 119 e 120 RDC 1.002/2025 · RDC 36/2013"
+                  },
+                  {
+                        "t": "ROI 46 — Protocolo de atendimento e encaminhamento em urgências/emergências: o que atende no local, estabilização e transferência segura, com assistência até a chegada da ambulância ou transferência.",
+                        "ref": "ROI 46 · Art. 116 RDC 1.002/2025",
+                        "crit": true
+                  }
+            ]
+      },
+      {
+            "title": "Bloco 3 — Tecnologias, radiologia e apoio (ROI 10 a 13)",
+            "items": [
+                  {
+                        "t": "ROI 10 — Registro de assistência técnica, manutenção, calibração e ajuste dos equipamentos (serviço, equipamento, detalhamento e assinatura); equipamentos em boas condições, sem ferrugem/sujidade; incubadoras de indicador biológico com manutenção preventiva no mínimo anual.",
+                        "ref": "ROI 10 · Arts. 134 a 137 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 11 — Supervisor de Proteção Radiológica (SPR) designado, Programa de Proteção Radiológica (PPR) implantado e testes do Anexo I das IN 94/95/2021 realizados com periodicidade, tolerâncias e relatórios com calibração da instrumentação. Sem radiologia, marque “Não se aplica”.",
+                        "ref": "ROI 11 · Arts. 141, 146 e 147 RDC 1.002/2025 · IN 94 e 95/2021 · RDC 611/2022"
+                  },
+                  {
+                        "t": "ROI 12 — Inventário de produtos/equipamentos de raios X com cadastro na Anvisa e informações atualizadas na autoridade sanitária local; equipamento portátil intraoral conforme requisitos do fabricante. Sem radiologia, marque “Não se aplica”.",
+                        "ref": "ROI 12 · Arts. 139, 140, 143 e 145 RDC 1.002/2025 · RDC 611/2022"
+                  },
+                  {
+                        "t": "ROI 13 — Controle de vetores e pragas eficaz e contínuo; controle químico por empresa habilitada (licença sanitária e ambiental, produtos regularizados), com documentação e registros disponíveis.",
+                        "ref": "ROI 13 · Art. 23, VIII e Art. 63 RDC 63/2011"
+                  }
+            ]
+      },
+      {
+            "title": "Bloco 4 — Estrutura física: ambientes (ROI 14 a 20) · Capítulo III",
+            "items": [
+                  {
+                        "t": "ROI 14 — Ambiente de assistência sem anestesia (complexidade A): sala ≥ 7,5 m², lavatório exclusivo sem contato manual com toalhas em suporte fechado, sabão líquido e lixeira com pedal, dispensador de álcool identificado, bancada, foco de luz, ventilação natural ou climatização ABNT NBR 7256 e instalação elétrica dimensionada. Se não é o seu tipo, marque “Não se aplica”.",
+                        "ref": "ROI 14 · Art. 14, I RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 15 — Consultório individual classe I sem sedação inalatória: sala ≥ 9 m² (dimensão mínima 2,20 m), lavatório exclusivo completo, álcool identificado, bancada, ar comprimido, água fria, elétrica dimensionada, compressor adequado com proteção acústica/filtro e ventilação ou climatização ABNT NBR 7256. Se não é o seu tipo, marque “Não se aplica”.",
+                        "ref": "ROI 15 · Art. 14, II RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 16 — Consultório individual classe I com sedação inalatória: requisitos do classe I mais segurança eletrostática conforme fabricante, gases medicinais (oxigênio e óxido nitroso), exaustão de resíduos de gás, cilindros portáteis fixados em carrinhos e ≤ 10 L. Sem sedação inalatória, marque “Não se aplica”.",
+                        "ref": "ROI 16 · Art. 14, III e §§1º a 3º RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 17 — Consultório individual classe II com sedação endovenosa: sala ≥ 12 m² (3,00 m), lavatório completo, gases (oxigênio, vácuo clínico e ar comprimido medicinal se necessário), energia de emergência/nobreak, recuperação pós-anestésica ≥ 10 m²/leito, porta de maca ≥ 1,10 × 2,10 m, rota acessível e climatização ABNT NBR 7256. Sem sedação endovenosa, marque “Não se aplica”.",
+                        "ref": "ROI 17 · Art. 14, IV RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 18 — Consultório coletivo (complexidade A): boxes de 9 m² por equipo (dimensão mínima 2,50 m), separação entre cadeiras ≥ 2,0 m, lavatório exclusivo completo, álcool identificado, bancada, ar comprimido, água fria, elétrica dimensionada, climatização ABNT NBR 7256 e compressor em local exclusivo. Se não é coletivo, marque “Não se aplica”.",
+                        "ref": "ROI 18 · Art. 14, V RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 19 — Sala de imagem odontológica: área conforme o equipamento, apenas 1 equipamento emissor de radiação ionizante por sala, lavatório exclusivo completo, projeto de blindagem (RDC 611/2022) e elétrica dimensionada. Sem sala de imagem, marque “Não se aplica”.",
+                        "ref": "ROI 19 · Art. 14, VI RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 20 — Centro Cirúrgico Odontológico (complexidade B): recepção/preparo, lavabo cirúrgico, sala cirúrgica ≥ 20 m² com 1 equipo, recuperação pós-anestésica com posto de enfermagem, gases e energia de emergência, climatização ABNT NBR 7256, expurgo, vestiários de barreira, DML, área administrativa e depósito. Se não é CCO, marque “Não se aplica”.",
+                        "ref": "ROI 20 · Art. 24 RDC 1.002/2025",
+                        "crit": true
+                  }
+            ]
+      },
+      {
+            "title": "Bloco 5 — Estrutura de processamento e equipo (ROI 21 a 27) · Capítulo III",
+            "items": [
+                  {
+                        "t": "ROI 21 — Estrutura de processamento de DM adequada ao tipo de serviço: bancada setorizada com barreira física ≥ 50 cm (só consultório individual), sala única exclusiva (≥ 4,8 m², climatizada) ou duas salas (limpeza e preparo/esterilização, ≥ 4,8 m² cada), sempre com fluxo unidirecional da área suja para a limpa.",
+                        "ref": "ROI 21 · Arts. 25, 26 e 29, parágrafo único RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 22 — Consultório coletivo em instituição de ensino: processamento em estrutura compatível (não usa bancada setorizada nem sala única), com salas, bancada/cuba e climatização conforme a norma. Fora de instituição de ensino, marque “Não se aplica”.",
+                        "ref": "ROI 22 · Art. 27 RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 23 — Sala exclusiva para desinfecção química por imersão (DM de assistência respiratória), dimensionada à demanda, com cuba profunda antirrespingo, bancada com álcool identificado e ventilação/climatização/exaustão ABNT. Se não utiliza, marque “Não se aplica”.",
+                        "ref": "ROI 23 · Art. 33 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 24 — Monitor multiparâmetros e equipamentos de emergência completos (termômetro, esfigmomanômetro, estetoscópio, oxímetro, aspirador de vias aéreas, suporte de fluido IV, carro/maleta com ressuscitador manual, sondas, materiais/medicamentos e DEA). Aplica-se a classe I com sedação inalatória, classe II com sedação endovenosa e CCO; fora disso, marque “Não se aplica”.",
+                        "ref": "ROI 24 · Art. 36 RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 25 — DM, equipamentos, aparelhos e mobiliários regularizados na Anvisa (quando aplicável), em bom estado de conservação/funcionamento, dentro das especificações ergonômicas e do fabricante; sem equipamentos inoperantes, avariados ou aglomerados na área de trabalho.",
+                        "ref": "ROI 25 · Arts. 37, 38 e 39 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 26 — Água de abastecimento do equipo potável; havendo purificação, manutenção preventiva/corretiva conforme o fabricante, com registros.",
+                        "ref": "ROI 26 · Art. 40 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 27 — Mangueiras e reservatórios do equipo íntegros e sem sujidade, substituídos conforme o fabricante ou ao perder integridade, drenados e mantidos vazios ao final do expediente.",
+                        "ref": "ROI 27 · Arts. 41, 42 e 134 RDC 1.002/2025"
+                  }
+            ]
+      },
+      {
+            "title": "Bloco 6 — Processamento: classificação à limpeza (ROI 28 a 35)",
+            "items": [
+                  {
+                        "t": "ROI 28 — DM classificados por criticidade (não críticos, semicríticos e críticos), conformação (complexos e não complexos) e instrução de uso do fabricante.",
+                        "ref": "ROI 28 · Arts. 43 e 45 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 29 — Serviço individual classe I processa DM em bancada setorizada dentro do consultório somente fora do horário das atividades clínicas. Se não é o seu caso, marque “Não se aplica”.",
+                        "ref": "ROI 29 · Art. 44 RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 30 — Método por criticidade: críticos esterilizados; semicríticos no mínimo desinfecção de alto nível (diagnóstico/ventilatória/analgesia/inaloterapia: limpeza + desinfecção intermediária); não críticos no mínimo desinfecção de baixo nível; risco de virar crítico durante a assistência → esterilização. Não processa DM incompatível, não regularizado, explante, veterinário ou uso único proibido.",
+                        "ref": "ROI 30 · Arts. 48 a 53 RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 31 — POP detalhado de processamento por etapa, elaborado pelo RT com base científica e normativa; DM, equipamentos, saneantes e embalagens usados só para os fins a que se destinam. NÃO há esterilização por imersão em desinfetante, desinfecção com aldeídos nem imersão de tubete anestésico.",
+                        "ref": "ROI 31 · Arts. 54 a 58 RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 32 — Pré-limpeza imediata após cada paciente, nas superfícies internas e externas dos DM e nas turbinas de alta rotação, sem deixar DM imerso em detergente no ponto de assistência.",
+                        "ref": "ROI 32 · Arts. 59 e 60 RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 33 — Limpeza manual antes da desinfecção/esterilização com acessórios adequados (não abrasivos, sem liberar partículas); DM de conformação complexa com limpeza automatizada complementar (ultrassônica ou equipamento indicado pelo fabricante).",
+                        "ref": "ROI 33 · Arts. 61, 62 e 65 RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 34 — Canulados: escovação interna com objetos compatíveis ou ultrassônica com conector e fluxo intermitente/tecnologia compatível; pistola de água sob pressão com adaptadores compatíveis para limpeza e enxague.",
+                        "ref": "ROI 34 · Arts. 67 e 68 RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 35 — Água de limpeza e enxague no mínimo potável; água dos equipamentos de limpeza automatizada conforme especificações dos fabricantes.",
+                        "ref": "ROI 35 · Arts. 63 e 64 RDC 1.002/2025",
+                        "crit": true
+                  }
+            ]
+      },
+      {
+            "title": "Bloco 7 — Processamento: secagem à esterilização (ROI 36 a 42)",
+            "items": [
+                  {
+                        "t": "ROI 36 — Secagem com secadora, ar comprimido medicinal/gás inerte/ar filtrado seco e sem óleo ou absorventes descartáveis não recicláveis (canulados com adaptadores); avaliação de limpeza e integridade com lupa ≥ 8x após cada limpeza e verificação periódica de funcionalidade registrada.",
+                        "ref": "ROI 36 · Arts. 70, 71 e 72 RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 37 — Saneantes regularizados na Anvisa e específicos para DM, conforme fabricante; diluição com recipiente graduado e troca da solução detergente de imersão a cada uso.",
+                        "ref": "ROI 37 · Art. 66 RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 38 — Embalagens específicas para esterilização, dimensionadas para circulação do vapor e abertura asséptica, selagem conforme fabricante/termosseladora; tecido de algodão íntegro e com plano de aquisição/substituição registrado. Sem embalagens proibidas (kraft, jornal, alumínio, caixa sem perfuração etc.) nem reuso de descartáveis.",
+                        "ref": "ROI 38 · Arts. 73 a 77 e 82 §2º RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 39 — Pacote identificado antes da esterilização, com indicador tipo 1 e etiqueta com data, responsável pelo preparo, lote da carga e DM incluídos (se embalagem não transparente), fixada na parte plástica do grau cirúrgico ou escrita com caneta adequada.",
+                        "ref": "ROI 39 · Arts. 78 a 81 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 40 — Validade da esterilidade definida com validação científica ou, sem validação, 6 meses do processamento, com embalagem íntegra/seca e armazenamento adequado, registrada no POP; suspeita de violação, umidade, sujidade ou dano → reprocessar antes do uso; data limite nunca além da validade da embalagem.",
+                        "ref": "ROI 40 · Art. 82 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 41 — Esterilização com tecnologia compatível com os DM e o fabricante (sem estufa nem caixa de luz ultravioleta); pacotes organizados com capacidade, posicionamento e espaço, afastados das paredes; grau cirúrgico papel com papel e plástico com plástico; água do esterilizador conforme fabricante.",
+                        "ref": "ROI 41 · Arts. 86 e 87 RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 42 — Monitoramento semanal com pacote teste (indicador biológico + integrador químico tipo 5 ou 6, embalagem dupla de grau cirúrgico, primeiro ciclo do dia, ponto de menor circulação de calor); ciclos seguintes com integrador 5 ou 6; registro de cada carga (data, lote, equipamento, resultado, pacotes, operador, tempo/temperatura/pressão) arquivado por ≥ 5 anos; Bowie & Dick no primeiro ciclo em autoclave a vácuo.",
+                        "ref": "ROI 42 · Arts. 88 a 92 RDC 1.002/2025",
+                        "crit": true
+                  }
+            ]
+      },
+      {
+            "title": "Bloco 8 — Desinfecção, armazenamento, resíduos e prótese (ROI 43 a 51)",
+            "items": [
+                  {
+                        "t": "ROI 43 — Desinfecção química conforme fabricante (tempo de exposição, imersão completa em recipiente exclusivo/rígido/estanque/identificado), monitorização de efetividade registrada por ≥ 5 anos, enxague com água potável e embalagem/identificação até o uso. DM de assistência ventilatória em sala própria. Se não realiza, marque “Não se aplica”.",
+                        "ref": "ROI 43 · Arts. 94 a 101 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 44 — DM esterilizados armazenados em local seco, protegido da luz solar direta e exclusivo, com manipulação mínima e integridade da embalagem garantida.",
+                        "ref": "ROI 44 · Art. 102 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 45 — Processamento externo só por empresa processadora regularizada, com contrato e POP de preparo prévio definido em conjunto; DM com preparo prévio antes do envio. Se processa no próprio serviço, marque “Não se aplica”.",
+                        "ref": "ROI 45 · Arts. 105 e 106 RDC 1.002/2025",
+                        "crit": true
+                  },
+                  {
+                        "t": "ROI 47 — Coletores/lixeiras compatíveis com cada resíduo, identificados, em boas condições, com tampa e pedal; resíduo de explante limpo e esterilizado antes da disposição final (desmontáveis acondicionados contra remontagem); caixa de perfurocortantes íntegra e dentro do limite.",
+                        "ref": "ROI 47 · Arts. 122 a 129 e 137 RDC 1.002/2025 · RDC 222/2018"
+                  },
+                  {
+                        "t": "ROI 48 — Laboratório de prótese com RT presente fisicamente durante o funcionamento. Sem laboratório vinculado, marque “Não se aplica”.",
+                        "ref": "ROI 48 · Art. 158 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 49 — Laboratório de prótese vinculado separado do serviço odontológico (parede/divisória até o teto com porta), área de trabalho ≥ 1,5 m, bancadas com ≥ 1,0 m entre si e ambientes mínimos (bancada, pia com caixa de decantação, arquivo, guarda de instrumental, DML, EPI e copa se houver). Sem laboratório, marque “Não se aplica”.",
+                        "ref": "ROI 49 · Arts. 163, 164, 165 e 169 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 50 — Laboratório de prótese: gases combustíveis longe de calor e conforme ABNT, fundição com exaustão (se houver) e compressor fora da área de trabalho ou com proteção acústica. Sem laboratório, marque “Não se aplica”.",
+                        "ref": "ROI 50 · Arts. 171 a 174 RDC 1.002/2025"
+                  },
+                  {
+                        "t": "ROI 51 — Laboratório de prótese: materiais regularizados na Anvisa (se aplicável), estocados/conservados conforme fabricante; fracionamento rotulado com lote, fabricação, validade, fabricante, data e responsável. Sem laboratório, marque “Não se aplica”.",
+                        "ref": "ROI 51 · Arts. 180 e 181 RDC 1.002/2025"
+                  }
+            ]
+      }
+]
+},
+cme: {
+  id:"cme", title:"Diagnóstico situacional de CME", norm:"RDC ANVISA nº 15/2012",
+  repo:"https://github.com/BoazMelo/diagnostico-situacional-cme",
+  triage:[
+    {key:"classe", label:"Classificação da CME", options:[
+      "Classe I — produtos não críticos, semicríticos e críticos de conformação não complexa",
+      "Classe II — também produtos de conformação complexa (canulados, lúmen estreito, videocirurgia)"]},
+    {key:"modelo", label:"Modelo operacional e porte", options:[
+      "Hospitalar (integrada a centro cirúrgico)","Ambulatorial / clínica cirúrgica ou odontológica",
+      "Centralizada / municipal (recebe de unidades satélites externas)"]},
+    {key:"objetivo", label:"Objetivo desta avaliação", options:[
+      "Assunção de responsabilidade técnica (transição de RT)","Auditoria interna periódica",
+      "Preparação para inspeção da Vigilância Sanitária","Consultoria técnica externa"]}
+  ],
+  blocks:[
+    {title:"Bloco 1 — Recepção e limpeza (área suja)", items:[
+      {t:"Barreira física entre área suja e área limpa (obrigatória na Classe II).", ref:"RDC 15/2012", crit:true},
+      {t:"Climatização/exaustão da área suja funcionando (pressão negativa / troca de ar).", ref:"RDC 15/2012"},
+      {t:"Equipamentos da Classe II presentes e operantes: lavadora ultrassônica com conector para canulados, pistola de água sob pressão e ar comprimido medicinal/filtrado. Na Classe I, marque “Não se aplica” ao que não for exigido.", ref:"RDC 15/2012", crit:true},
+      {t:"Detergente enzimático com diluição correta e troca na frequência definida, com registro.", ref:"RDC 15/2012"},
+      {t:"Monitoramento da eficácia da limpeza realizado e registrado.", ref:"RDC 15/2012 · SOBECC"},
+      {t:"Qualidade da água monitorada, com laudo disponível.", ref:"RDC 15/2012"},
+      {t:"EPIs completos disponíveis e usados na área suja.", ref:"NR-32"}
+    ]},
+    {title:"Bloco 2 — Preparo e esterilização (área limpa)", items:[
+      {t:"Bancadas de preparo adequadas, íntegras e laváveis.", ref:"RDC 15/2012"},
+      {t:"Lentes intensificadoras de imagem (lupa com aumento mínimo de 8x) com iluminação, para inspeção do material.", ref:"RDC 15/2012"},
+      {t:"Embalagens para esterilização com registro na ANVISA e adequadas a cada produto.", ref:"RDC 15/2012"},
+      {t:"Seladoras térmicas com calibração anual documentada.", ref:"RDC 15/2012"},
+      {t:"Autoclaves operantes, com qualificação térmica/de desempenho anual documentada.", ref:"RDC 15/2012", crit:true},
+      {t:"Controle climático da área limpa (temperatura/umidade) monitorado.", ref:"RDC 15/2012"}
+    ]},
+    {title:"Bloco 3 — Monitoramento de ciclos e rastreabilidade", items:[
+      {t:"Teste Bowie & Dick diário (1º ciclo, câmara vazia e pré-aquecida) nas autoclaves a vácuo.", ref:"RDC 15/2012"},
+      {t:"Indicadores químicos: Classe 1 externo em todos os pacotes; Classes 5 ou 6 conforme a criticidade.", ref:"RDC 15/2012"},
+      {t:"Indicador biológico diário em pacote desafio e em toda carga com implantáveis, com registro.", ref:"RDC 15/2012", crit:true},
+      {t:"Incubadora de indicador biológico com calibração documentada.", ref:"RDC 15/2012"},
+      {t:"Rastreabilidade ponta a ponta registrada (lote, equipamento, data, operador e parâmetros do ciclo).", ref:"RDC 15/2012"}
+    ]},
+    {title:"Bloco 4 — Armazenamento e distribuição (área estéril)", items:[
+      {t:"Acesso restrito à área de armazenamento de material estéril.", ref:"RDC 15/2012"},
+      {t:"Superfícies laváveis e ambiente limpo e seco.", ref:"RDC 15/2012"},
+      {t:"Registro diário de temperatura e umidade da área estéril.", ref:"RDC 15/2012"},
+      {t:"Estocagem em prateleiras/cestos aramados, sem contato com piso, parede ou teto.", ref:"RDC 15/2012"},
+      {t:"Controle de validade com giro PEPS/FIFO (primeiro que vence, primeiro que sai).", ref:"RDC 15/2012"},
+      {t:"Transporte/distribuição em recipientes rígidos, fechados e exclusivos.", ref:"RDC 15/2012"}
+    ]},
+    {title:"Bloco 5 — Governança, documentação e equipe", items:[
+      {t:"Licença Sanitária vigente e Certificado de Responsabilidade Técnica (CRT) do enfermeiro RT.", ref:"RDC 15/2012 · COFEN 727/2023"},
+      {t:"Regimento interno e POPs atualizados e revisados periodicamente.", ref:"RDC 15/2012"},
+      {t:"Plano de contingência para falhas (equipamento, água, energia, insumos).", ref:"RDC 15/2012"},
+      {t:"Dimensionamento de enfermagem compatível com a demanda e os turnos.", ref:"COFEN 727/2023"},
+      {t:"Educação permanente da equipe realizada e registrada formalmente.", ref:"RDC 15/2012"},
+      {t:"Saúde ocupacional: vacinação e exames periódicos da equipe em dia.", ref:"NR-32"}
+    ]},
+    {title:"Bloco 6 — Interfaces externas", items:[
+      {t:"Pré-limpeza nas unidades solicitantes/satélites com qualidade adequada (sem matéria orgânica ressecada).", ref:"RDC 15/2012"},
+      {t:"Acondicionamento do material contaminado e guias de remessa preenchidas e conferidas.", ref:"RDC 15/2012"},
+      {t:"Manutenção preventiva/corretiva de equipamentos dentro dos prazos contratados.", ref:"RDC 15/2012"},
+      {t:"Abastecimento de insumos críticos sem rupturas frequentes (embalagens, indicadores, detergente).", ref:"RDC 15/2012"},
+      {t:"Gerenciamento de resíduos (PGRSS) implantado e segregação correta.", ref:"RDC 222/2018"}
+    ]},
+    {title:"Bloco 7 — Performance operacional", items:[
+      {t:"Fluxo sem gargalos relevantes (sem acúmulo crônico na recepção, filas para autoclave ou espera excessiva de resfriamento).", ref:"Performance operacional"},
+      {t:"Retrabalho baixo: poucos pacotes molhados, embalagens rasgadas/danificadas ou vencimentos por estoque parado.", ref:"Performance operacional"},
+      {t:"Capacidade instalada (equipamentos + equipe por turno) compatível com a demanda.", ref:"Performance operacional"},
+      {t:"Pouco retrabalho causado por falhas de pré-limpeza/acondicionamento dos setores clientes.", ref:"Performance operacional"}
+    ]}
+  ]
+}
+};
+
+/* ---------- Estado (salvo neste aparelho; nada é enviado a servidor) ---------- */
+var state = null;
+function newState(modId){
+  var m = MODULES[modId];
+  return { mod:modId, step:0, // 0=identificação, 1=triagem, 2..=blocos
+    ident:{servico:"",cidade:"",data:"",avaliador:"",rt:"",registro:""},
+    triage:{}, answers:{}, // answers["b-i"] = {status, evidence}
+    swot:null, plan:null };
+}
+function totalSteps(){ return 2 + MODULES[state.mod].blocks.length; }
+/* Salvamento automático neste aparelho (localStorage), por produto */
+function storageKey(mod){ return mod==="odonto" ? "diagnostico-progresso-v2-odonto" : "diagnostico-progresso-"+mod; }
+function saveProgress(){
+  if(!state || state.example) return;
+  try{ localStorage.setItem(storageKey(state.mod), JSON.stringify({
+    mod:state.mod, step:state.step, ident:state.ident, triage:state.triage,
+    answers:state.answers, swot:state.swot, plan:state.plan,
+    atResults:!!state.atResults, savedAt:new Date().toISOString() })); }catch(e){}
+}
+function loadProgress(mod){
+  try{ var raw=localStorage.getItem(storageKey(mod)); if(!raw) return null;
+    var d=JSON.parse(raw); if(!d || d.mod!==mod) return null; return d; }catch(e){ return null; }
+}
+function clearProgress(mod){ try{ localStorage.removeItem(storageKey(mod)); }catch(e){} }
+function hasProgress(d){
+  if(!d) return false;
+  return Object.keys(d.answers||{}).length>0 || !!(d.ident && d.ident.servico) || (d.step||0)>0;
+}
+function stateFromSaved(d){
+  var st=newState(d.mod);
+  st.step=Math.min(d.step||0, totalStepsFor(d.mod)-1);
+  st.ident=Object.assign(st.ident,d.ident||{});
+  st.triage=d.triage||{}; st.answers=d.answers||{};
+  st.swot=d.swot||null; st.plan=d.plan||null; st.atResults=!!d.atResults;
+  return st;
+}
+function totalStepsFor(mod){ return 2 + MODULES[mod].blocks.length; }
+function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+function toast(msg){ var t=document.getElementById("toast"); t.textContent=msg; t.style.display="block";
+  setTimeout(function(){ t.style.display="none"; }, 3600); }
+function scrollTop(){ window.scrollTo(0,0); }
+
+/* ---------- Render do wizard ---------- */
+function renderSteps(){
+  var m = MODULES[state.mod], labels = [L.identify, L.triage];
+  m.blocks.forEach(function(b,i){ labels.push("Bloco "+(i+1)); });
+  document.getElementById("steps").innerHTML = labels.map(function(lb,i){
+    var cls = i===state.step ? "on" : (i<state.step ? "done" : "");
+    return '<span class="'+cls+'">'+esc(lb)+'</span>';
+  }).join("");
+  var pct = Math.round(((state.step+1)/totalSteps())*100);
+  document.getElementById("progressBar").style.width = pct+"%";
+  var answered=Object.keys(state.answers).filter(function(k){return state.answers[k].status;}).length;
+  var totalItems=m.blocks.reduce(function(n,b){return n+b.items.length;},0);
+  document.getElementById("progressText").textContent =
+    "Etapa "+(state.step+1)+" de "+totalSteps()+" · "+answered+" de "+totalItems+" itens respondidos";
+  document.getElementById("btnBack").style.visibility = state.step===0 ? "hidden" : "visible";
+  document.getElementById("btnNext").textContent =
+    state.step===totalSteps()-1 ? "Gerar relatório, SWOT e plano 5W3H ✓" : "Continuar →";
+}
+
+function renderStep(){
+  renderSteps();
+  var m = MODULES[state.mod], body = document.getElementById("wizardBody"), html = "";
+  if(state.step===0){
+    html = '<section class="card"><h2>'+esc(m.title)+'</h2>'+
+      '<p class="muted">'+esc(m.norm)+' — primeiro, identifique o serviço avaliado. Pode deixar em branco o que ainda não souber; o relatório mostra o que faltou.</p>'+
+      '<div class="grid2">'+
+      field("servico","Nome do serviço / unidade","Ex.: Clínica Odontológica Sorriso; CME do Hospital…")+
+      field("cidade","Município / UF","Ex.: Marília/SP")+
+      '<label class="field"><span>Data da avaliação</span><input type="date" id="f-data" value="'+esc(state.ident.data)+'"></label>'+
+      field("avaliador","Quem está avaliando (nome e função)","Ex.: Maria Silva — ASB")+
+      field("rt","Responsável técnico (RT)","Nome do RT do serviço")+
+      field("registro","Registro no conselho (CRO / COREN / outro)","Ex.: CRO-SP 00000")+
+      '</div></section>';
+  } else if(state.step===1){
+    html = '<section class="card"><h2>'+L.triage+'</h2>'+
+      '<p class="muted">Estas respostas calibram a avaliação: o que não se aplica ao seu tipo de serviço você marca como “Não se aplica” nos blocos.</p>'+
+      (state.mod==="odonto"?'<div class="liminar" style="margin:0 0 8px"><strong>⚖ Liminar de 13/12/2026:</strong> serviço <strong>já em funcionamento regularizado</strong> marca “Não se aplica” nos <strong>itens 14 a 27 do ROI</strong> (Capítulo III suspenso; orientação Anvisa de 18/12/2026). Serviço novo responde tudo.<div class="navrow"><button type="button" class="btn btn-primary" id="btnLiminar">Meu serviço já funciona e é regularizado — marcar itens 14 a 27 como “Não se aplica”</button></div></div>':"")+
+      m.triage.map(function(q){
+        var opts = ['<option value="">— selecione —</option>'].concat(q.options.map(function(o){
+          return '<option value="'+esc(o)+'"'+(state.triage[q.key]===o?" selected":"")+'>'+esc(o)+'</option>';
+        })).join("");
+        return '<label class="field"><span>'+esc(q.label)+'</span>'+
+          '<select data-triage="'+q.key+'">'+opts+'</select></label>';
+      }).join("")+'</section>';
+  } else {
+    var bi = state.step-2, block = m.blocks[bi];
+    var doneInBlock=block.items.filter(function(_,ii){var a=state.answers[bi+"-"+ii];return a&&a.status;}).length;
+    html = '<section><div class="wiz-head"><span class="block-count">Bloco '+(bi+1)+' de '+m.blocks.length+' · '+doneInBlock+'/'+block.items.length+' respondidos</span><h2>'+esc(block.title.replace(/^Bloco \d+ — /,""))+'</h2>'+
+      '<p class="muted">Um toque por item: marque a situação real. Sem resposta = <strong>pendente de verificação</strong> (nunca presumimos conformidade).</p></div>'+
+      ((state.mod==="odonto"&&(bi===3||bi===4))?'<div class="liminar" style="margin:8px 0 4px"><strong>⚖ Capítulo III suspenso pela liminar (13/12/2026)</strong> para serviço já em funcionamento regularizado: marque “Não se aplica” nestes itens (ROI 14 a 27), conforme orientação Anvisa de 18/12/2026. Serviço novo responde normalmente.<div class="navrow"><button type="button" class="btn btn-primary" id="btnLiminar">Marcar itens 14 a 27 como “Não se aplica”</button></div></div>':"")+
+      block.items.map(function(item,ii){
+        var key = bi+"-"+ii, a = state.answers[key] || {};
+        var icons={c:"✓",pc:"◐",nc:"✕",na:"—",pend:"?"};
+        var btns = ["c","pc","nc","na","pend"].map(function(s){
+          return '<button type="button" class="status-btn'+(a.status===s?" sel-"+s:"")+
+            '" data-status="'+s+'" data-key="'+key+'" aria-pressed="'+(a.status===s)+'"><span class="st-ic" aria-hidden="true">'+icons[s]+'</span><span>'+L.status[s]+'</span></button>';
+        }).join("");
+        return '<article class="item'+(a.status?" answered":"")+'"><span class="ref">'+esc(item.ref)+'</span>'+
+          (item.crit?'<span class="crit">'+L.critical+'</span>':"")+
+          '<p>'+esc(item.t)+'</p><div class="status-row">'+btns+'</div>'+
+          '<label class="evidence"><span>'+L.evidence+'</span>'+
+          '<textarea data-evidence="'+key+'" placeholder="'+L.evidencePh+'">'+esc(a.evidence||"")+'</textarea></label></article>';
+      }).join("")+'</section>';
+  }
+  body.innerHTML = html;
+  bindStep();
+}
+function field(key,label,ph){
+  return '<label class="field"><span>'+label+'</span>'+
+    '<input type="text" id="f-'+key+'" value="'+esc(state.ident[key])+'" placeholder="'+ph+'"></label>';
+}
+function collectStep(){
+  if(state.step===0){
+    ["servico","cidade","avaliador","rt","registro"].forEach(function(k){
+      var el=document.getElementById("f-"+k); if(el) state.ident[k]=el.value.trim();
+    });
+    var d=document.getElementById("f-data"); if(d) state.ident.data=d.value;
+  }
+  saveProgress();
+}
+function showCritAlert(item){
+  var box=document.getElementById("critAlert");
+  box.innerHTML="<strong>⚠ Risco sanitário crítico:</strong> você marcou como <strong>não conforme</strong> um item crítico — "+esc(item.t)+" <span class='mono small'>("+esc(item.ref)+")</span><br>Isso exige ação ou bloqueio imediato. O item entra destacado no relatório e no plano de 0–30 dias. "+
+    '<button type="button" class="btn btn-ghost" style="margin-top:10px" onclick="document.getElementById(\'critAlert\').style.display=\'none\'">Entendi</button>';
+  box.style.display="block";
+  box.scrollIntoView({behavior:"smooth",block:"center"});
+}
+function applyLiminarNA(){
+  /* ROI 14 a 27 = blocos 4 e 5 (índices 3 e 4) do módulo odontológico */
+  [3,4].forEach(function(bi){
+    MODULES.odonto.blocks[bi].items.forEach(function(item,ii){
+      var key=bi+"-"+ii;
+      state.answers[key]=state.answers[key]||{};
+      state.answers[key].status="na";
+      if(!state.answers[key].evidence) state.answers[key].evidence="Não se aplica — Capítulo III suspenso pela liminar de 13/12/2026 para serviço em funcionamento regularizado (orientação Anvisa de 18/12/2026).";
+    });
+  });
+  state.triage.situacao="Já em funcionamento e regularizado (itens 14 a 27 do ROI = “Não se aplica”)";
+  saveProgress(); renderStep();
+  toast("Itens 14 a 27 do ROI marcados como “Não se aplica” (liminar). Você pode mudar qualquer um depois.");
+}
+function bindStep(){
+  var bl=document.getElementById("btnLiminar");
+  if(bl) bl.addEventListener("click",applyLiminarNA);
+  /* Identificação também salva ao digitar, sem esperar trocar de etapa */
+  document.querySelectorAll("#wizardBody input").forEach(function(inp){
+    inp.addEventListener("input",function(){ collectStep(); });
+    inp.addEventListener("change",function(){ collectStep(); });
+  });
+  document.querySelectorAll("[data-triage]").forEach(function(sel){
+    sel.addEventListener("change",function(){ state.triage[sel.dataset.triage]=sel.value; saveProgress(); });
+  });
+  document.querySelectorAll("[data-status]").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var key=btn.dataset.key;
+      state.answers[key]=state.answers[key]||{};
+      state.answers[key].status = state.answers[key].status===btn.dataset.status ? null : btn.dataset.status;
+      saveProgress();
+      var card=btn.closest(".item");
+      card.querySelectorAll("[data-status]").forEach(function(b){
+        var on=b.dataset.status===state.answers[key].status;
+        b.className="status-btn"+(on?" sel-"+b.dataset.status:"");
+        b.setAttribute("aria-pressed",on);
+      });
+      card.classList.toggle("answered",!!state.answers[key].status);
+      renderSteps();
+      var parts=key.split("-"), item=MODULES[state.mod].blocks[+parts[0]].items[+parts[1]];
+      if(item.crit && state.answers[key].status==="nc") showCritAlert(item);
+    });
+  });
+  document.querySelectorAll("[data-evidence]").forEach(function(ta){
+    ta.addEventListener("input",function(){
+      var key=ta.dataset.evidence;
+      state.answers[key]=state.answers[key]||{};
+      state.answers[key].evidence=ta.value; saveProgress();
+    });
+  });
+}
+</script>
+
+<script>
+"use strict";
+/* ---------- Análise das respostas ---------- */
+/* Índice de conformidade: conforme=100, parcialmente conforme=50, não conforme=0.
+   "Não se aplica" e pendentes ficam fora do denominador.
+   Conferência: 1 conforme + 1 parcial + 1 não conforme = (100+50+0)/3 = 50%.
+   Esta é a ÚNICA conta do índice — geral e por bloco, em todas as saídas
+   (tela, PDF, Word, texto copiado e resumo do WhatsApp). */
+function conformityIndex(counts){
+  var valid=counts.c+counts.pc+counts.nc;
+  if(!valid) return null;
+  var points=(counts.c*100)+(counts.pc*50)+(counts.nc*0);
+  return Math.round(points/valid);
+}
+function whatsappText(an){
+  var m=MODULES[state.mod], id=state.ident;
+  var lines=[
+    m.title.charAt(0).toUpperCase()+m.title.slice(1)+" ("+m.norm+")"+(id.servico?" — "+id.servico:""),
+    "Índice de conformidade geral: "+(an.pct===null?"—":an.pct+"%")+
+      " (conforme=100, parcial=50, não conforme=0; não se aplica e pendentes fora do cálculo)",
+    "Conforme "+an.counts.c+" · parcial "+an.counts.pc+" · não conforme "+an.counts.nc+
+      " · não se aplica "+an.counts.na+" · pendente de verificação "+an.counts.pend
+  ];
+  an.blocks.forEach(function(b){
+    lines.push("- "+b.title+": "+(b.pct===null?"—":b.pct+"%")+
+      (b.counts.pend?" ("+b.counts.pend+" pendente(s))":""));
+  });
+  if(an.critical.length) lines.push("⚠ "+an.critical.length+" risco(s) crítico(s) — ação/bloqueio imediato.");
+  lines.push("Relatório, SWOT e plano 5W3H gerados na ferramenta gratuita do Boaz Melo (@enf.boazmelo).");
+  return lines.join("\n");
+}
+function analyze(){
+  var m = MODULES[state.mod], counts={c:0,pc:0,nc:0,na:0,pend:0}, rows=[], critical=[], blocks=[];
+  m.blocks.forEach(function(block,bi){
+    var bc={c:0,pc:0,nc:0,na:0,pend:0};
+    block.items.forEach(function(item,ii){
+      var a = state.answers[bi+"-"+ii]||{};
+      var status = a.status || "pend"; /* trava anti-invenção */
+      counts[status]++; bc[status]++;
+      var row={block:block.title,item:item.t,ref:item.ref,crit:!!item.crit,
+               status:status,evidence:(a.evidence||"").trim()};
+      rows.push(row);
+      if(item.crit && (status==="nc"||status==="pc")) critical.push(row);
+    });
+    blocks.push({title:block.title,counts:bc,pct:conformityIndex(bc)});
+  });
+  return {counts:counts,rows:rows,critical:critical,pct:conformityIndex(counts),blocks:blocks,total:rows.length};
+}
+function horizonFor(row){
+  if(row.status==="pend") return "0–30 dias";
+  if(row.crit) return "0–30 dias";
+  if(row.status==="nc") return "31–90 dias";
+  return "31–90 dias"; /* pc */
+}
+function buildSwot(an){
+  var f=[],fr=[],am=[];
+  an.rows.forEach(function(r){
+    if(r.status==="c") f.push("• "+r.item);
+    if(r.status==="nc"||r.status==="pc") fr.push("• ["+L.statusShort[r.status]+"] "+r.item);
+    if(r.crit&&(r.status==="nc"||r.status==="pc")) am.push("• Risco crítico: "+r.item);
+    if(r.status==="pend") am.push("• Não verificado: "+r.item);
+  });
+  return {
+    forcas: f.length?f.join("\n"):"• (nenhum item conforme registrado — complete a avaliação)",
+    fraquezas: fr.length?fr.join("\n"):"• (nenhuma não conformidade registrada)",
+    oportunidades:"• Padronizar POPs e registros a partir dos itens parcialmente conformes\n• Treinamento da equipe nos pontos fracos identificados\n• Revisão periódica com esta ferramenta para acompanhar a evolução\n(edite livremente)",
+    ameacas: am.length?am.join("\n"):"• (sem riscos críticos ou pendências registrados)"
+  };
+}
+function buildPlan(an){
+  return an.rows.filter(function(r){return r.status==="nc"||r.status==="pc"||r.status==="pend";})
+    .map(function(r){
+      return { what:(r.status==="pend"?"Verificar no local: ":"Corrigir: ")+r.item,
+        why:r.ref+" — situação atual: "+L.status[r.status],
+        who:"", where:state.ident.servico||"", when:horizonFor(r),
+        how:"", cost:"", measure:"Reavaliação do item como “Conforme” com evidência registrada" };
+    });
+}
+
+/* ---------- Tela de resultados ---------- */
+function renderResults(){
+  var m=MODULES[state.mod], an=analyze();
+  if(!state.swot) state.swot=buildSwot(an);
+  if(!state.plan) state.plan=buildPlan(an);
+  var id=state.ident;
+  var dataFmt = id.data ? id.data.split("-").reverse().join("/") : "(não informada)";
+  var triageLines = m.triage.map(function(q){
+    return "<tr><th>"+esc(q.label)+"</th><td>"+esc(state.triage[q.key]||"(não informado)")+"</td></tr>";
+  }).join("");
+  var scoreHtml = ["c","pc","nc","na","pend"].map(function(s){
+    return '<div class="score s-'+s+'"><b>'+an.counts[s]+'</b><span>'+L.status[s]+'</span></div>';
+  }).join("");
+  var ringPct=an.pct===null?0:an.pct, ringC=(2*Math.PI*56).toFixed(1);
+  var ringColor=an.pct===null?"var(--na)":(an.pct>=80?"var(--ok)":(an.pct>=50?"var(--warn)":"var(--bad)"));
+  var ringHtml='<div class="ring-wrap"><div class="ring" role="img" aria-label="Índice de conformidade '+(an.pct===null?"não calculado":an.pct+" por cento")+'">'+
+    '<svg width="132" height="132" viewBox="0 0 132 132"><circle cx="66" cy="66" r="56" fill="none" stroke="var(--line)" stroke-width="13"/>'+
+    '<circle cx="66" cy="66" r="56" fill="none" stroke="'+ringColor+'" stroke-width="13" stroke-linecap="round" stroke-dasharray="'+ringC+'" stroke-dashoffset="'+(ringC*(1-ringPct/100)).toFixed(1)+'"/></svg>'+
+    '<div class="ring-num"><span>'+(an.pct===null?"—":an.pct+"%")+'<small>CONFORMIDADE</small></span></div></div>'+
+    '<div style="flex:1;min-width:220px"><h3 style="font-size:1.2rem">Índice de conformidade geral</h3>'+
+    '<p class="muted" style="margin:4px 0 0">Conforme = 100 · Parcialmente conforme = 50 · Não conforme = 0. “Não se aplica” e pendentes ficam fora do cálculo. Restam <strong>'+an.counts.pend+' item(ns) pendente(s)</strong> de verificação no local'+(an.critical.length?' e <strong>'+an.critical.length+' risco(s) crítico(s)</strong> para ação imediata':"")+'.</p></div></div>';
+  var critHtml = an.critical.length ?
+    '<div class="alert-box"><h3>⚠ Riscos sanitários críticos — ação/bloqueio imediato</h3><ul>'+
+    an.critical.map(function(r){return "<li>"+esc(r.item)+" <span class='mono small'>("+esc(r.ref)+")</span></li>";}).join("")+
+    "</ul></div>" : "";
+  var reportHtml = "", lastBlock="";
+  an.rows.forEach(function(r){
+    if(r.block!==lastBlock){ lastBlock=r.block;
+      reportHtml += '<h3 style="margin-top:20px">'+esc(r.block)+'</h3>'+
+        '<table class="report"><thead><tr><th style="width:42%">Item avaliado</th><th>Norma</th><th>Status</th><th>Evidência</th></tr></thead><tbody>';
+    }
+    reportHtml += "<tr><td>"+esc(r.item)+(r.crit?' <span class="crit">'+L.critical+"</span>":"")+"</td>"+
+      "<td class='mono small'>"+esc(r.ref)+"</td>"+
+      '<td><span class="pill pill-'+r.status+'">'+L.status[r.status]+"</span></td>"+
+      "<td>"+esc(r.evidence||"—")+"</td></tr>";
+    /* fecha tabela no fim do bloco */
+    var idx=an.rows.indexOf(r);
+    if(idx===an.rows.length-1 || an.rows[idx+1].block!==r.block) reportHtml+="</tbody></table>";
+  });
+  var swotHtml = [["forcas","Forças (interno)"],["fraquezas","Fraquezas (interno)"],
+                  ["oportunidades","Oportunidades (externo)"],["ameacas","Ameaças (externo)"]]
+    .map(function(p){ return '<div><label for="swot-'+p[0]+'">'+p[1]+'</label>'+
+      '<textarea id="swot-'+p[0]+'" data-swot="'+p[0]+'">'+esc(state.swot[p[0]])+"</textarea></div>"; }).join("");
+  var planHtml = state.plan.length ? state.plan.map(function(p,i){
+    return '<article class="plan-card"><span class="horizon">Prazo sugerido: '+esc(p.when)+'</span>'+
+      '<div class="plan-grid">'+
+      planField(i,"what","O quê (What)",p.what)+planField(i,"why","Por quê (Why)",p.why)+
+      planField(i,"who","Quem (Who) — responsável",p.who)+planField(i,"where","Onde (Where)",p.where)+
+      '<label class="field"><span>Quando (When)</span><select data-plan="'+i+':when">'+
+        ["0–30 dias","31–90 dias","+90 dias"].map(function(h){
+          return '<option'+(p.when===h?" selected":"")+">"+h+"</option>";}).join("")+"</select></label>"+
+      planField(i,"how","Como (How)",p.how)+
+      planField(i,"cost","Quanto custa (How much)",p.cost)+
+      planField(i,"measure","Como mensurar (How to measure)",p.measure)+
+      "</div></article>";
+  }).join("") : '<p class="muted">Nenhuma ação gerada: não há itens não conformes, parciais ou pendentes. Parabéns — mantenha as revisões periódicas.</p>';
+
+  var waText=whatsappText(an);
+  document.getElementById("results").innerHTML =
+    (state.example?'<div class="example-banner">👀 Você está vendo um <strong>exemplo fictício</strong>, com dados inventados só para demonstrar o resultado. Seu preenchimento real não foi apagado. <button type="button" class="btn btn-ghost" id="btnExitExample" style="margin-top:10px">Sair do exemplo</button></div>':"")+
+    '<section class="card"><h2>Relatório de diagnóstico — '+esc(m.title)+'</h2>'+
+    '<p class="muted">'+esc(m.norm)+' · documento estruturado para revisão e assinatura do responsável técnico.</p>'+
+    '<table class="report"><tbody>'+
+    "<tr><th>Serviço / unidade</th><td>"+esc(id.servico||"(não informado)")+"</td></tr>"+
+    "<tr><th>Município / UF</th><td>"+esc(id.cidade||"(não informado)")+"</td></tr>"+
+    "<tr><th>Data da avaliação</th><td>"+esc(dataFmt)+"</td></tr>"+
+    "<tr><th>Avaliador(a)</th><td>"+esc(id.avaliador||"(não informado)")+"</td></tr>"+
+    "<tr><th>Responsável técnico</th><td>"+esc(id.rt||"(não informado)")+
+      (id.registro?" — "+esc(id.registro):"")+"</td></tr>"+triageLines+
+    "</tbody></table>"+
+    ringHtml+'<div class="score-grid">'+scoreHtml+"</div>"+
+    '<div class="block-index">'+an.blocks.map(function(b){
+      return '<div class="row"><span>'+esc(b.title)+'</span><strong>'+(b.pct===null?"—":b.pct+"%")+'</strong>'+
+        '<span class="bar"><i style="width:'+(b.pct||0)+'%"></i></span>'+
+        (b.counts.pend?'<span class="muted small">'+b.counts.pend+' pendente(s) neste bloco</span>':"")+'</div>';
+    }).join("")+'</div>'+
+    critHtml+reportHtml+
+    '<div class="sign"><div>Responsável técnico — assinatura e registro<br><span class="muted small">Local e data: ______________________</span></div>'+
+    '<div>Representante legal — ciência (assinatura/carimbo)<br><span class="muted small">Local e data: ______________________</span></div></div>'+
+    "</section>"+
+
+    '<section class="card"><h2>Matriz SWOT (FOFA) sanitária</h2>'+
+    '<p class="muted">Pré-preenchida a partir das suas respostas. Edite livremente antes de copiar/baixar.</p>'+
+    '<div class="swot">'+swotHtml+"</div></section>"+
+
+    '<section class="card"><h2>Plano de ação 5W3H</h2>'+
+    '<p class="muted">Gerado dos itens não conformes, parciais e pendentes: riscos críticos e verificações em 0–30 dias; demais correções em 31–90 dias (ajuste para +90 dias o que exigir obra ou compra grande). Complete quem, como e quanto custa.</p>'+
+    planHtml+"</section>"+
+
+    '<section class="card no-print"><h2>Exportar o resultado</h2>'+
+    '<p class="muted">O progresso está salvo neste aparelho. Para guardar fora daqui ou compartilhar, exporte — escolha pelo uso:</p>'+
+    '<div class="export-grid">'+
+    '<button type="button" class="export-btn export-pdf" id="btnPdf"><b>📄 PDF — para assinar</b><span>Baixa o PDF pronto do documento completo (relatório + SWOT + plano + termo e linhas de assinatura), para imprimir ou assinar digitalmente.</span></button>'+
+    '<button type="button" class="export-btn" id="btnWord"><b>📝 Word — para editar</b><span>Baixa o arquivo .doc formatado, para abrir no Word/Google Docs, corrigir e completar antes de assinar.</span></button>'+
+    '</div>'+
+    '<div class="navrow"><a class="btn" id="btnWhatsApp" style="background:#25d366;color:#06351a;text-decoration:none;display:inline-flex;align-items:center;justify-content:center" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(waText)+'">Compartilhar resumo no WhatsApp</a>'+
+    '<button type="button" class="btn btn-ghost" id="btnCopy">Copiar texto completo</button>'+
+    '<button type="button" class="btn btn-ghost" id="btnDownload">Baixar arquivo (.md)</button></div>'+
+    '<div class="navrow"><button type="button" class="btn btn-ghost" id="btnBackEdit">← Voltar e corrigir respostas</button>'+
+    '<button type="button" class="btn btn-ghost" id="btnNew">Voltar à página do produto</button></div>'+
+    (an.counts.nc>0?'<div class="cta-insta"><h3>Quer ajuda para corrigir?</h3><p class="muted" style="margin:4px 0 0">Seu diagnóstico tem '+an.counts.nc+' item(ns) não conforme(s). Fala comigo: consultoria em CME e biossegurança para consultórios, direto com quem criou o método.</p><a href="https://www.instagram.com/enf.boazmelo/" target="_blank" rel="noopener">Fala comigo no Instagram @enf.boazmelo</a></div>':"")+
+    '<p class="small muted" style="margin-top:16px">Ajudou? Deixe uma estrela ⭐ no repositório: <a href="'+m.repo+'" target="_blank" rel="noopener">'+m.repo.replace("https://","")+'</a> · Dúvidas e consultoria: <a href="https://www.instagram.com/enf.boazmelo/" target="_blank" rel="noopener">Instagram @enf.boazmelo</a></p>'+
+    "</section>";
+
+  document.querySelectorAll("[data-swot]").forEach(function(ta){
+    ta.addEventListener("input",function(){ state.swot[ta.dataset.swot]=ta.value; saveProgress(); });
+  });
+  document.querySelectorAll("[data-plan]").forEach(function(el){
+    el.addEventListener("input",function(){
+      var parts=el.dataset.plan.split(":"); state.plan[+parts[0]][parts[1]]=el.value; saveProgress();
+    });
+    el.addEventListener("change",function(){
+      var parts=el.dataset.plan.split(":"); state.plan[+parts[0]][parts[1]]=el.value; saveProgress();
+    });
+  });
+  document.body.classList.add("has-print-doc");
+  document.getElementById("printDoc").innerHTML=documentHtml(an);
+  /* Toda exportação recalcula a análise na hora do clique: o índice
+     exportado é sempre o das respostas atuais, nunca um valor capturado. */
+  window.onbeforeprint=function(){
+    document.getElementById("printDoc").innerHTML=documentHtml(analyze());
+  };
+  document.getElementById("btnWhatsApp").addEventListener("click",function(){
+    this.href="https://wa.me/?text="+encodeURIComponent(whatsappText(analyze()));
+  });
+  document.getElementById("btnPdf").addEventListener("click",function(){
+    var blob=makePdf(analyze());
+    var a=document.createElement("a");
+    a.href=URL.createObjectURL(blob);
+    a.download=(state.example?"exemplo-":"")+"diagnostico-"+state.mod+"-"+(state.ident.data||"sem-data")+".pdf";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+    toast("PDF baixado, pronto para imprimir e assinar.");
+  });
+  document.getElementById("btnWord").addEventListener("click",function(){
+    var html='<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40"><head><meta charset="utf-8"><title>'+esc(m.title)+'</title></head><body>'+documentHtml(analyze())+'</body></html>';
+    var blob=new Blob(['\ufeff'+html],{type:"application/msword;charset=utf-8"});
+    var a=document.createElement("a");
+    a.href=URL.createObjectURL(blob);
+    a.download=(state.example?"exemplo-":"")+"diagnostico-"+state.mod+"-"+(state.ident.data||"sem-data")+".doc";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+    toast("Arquivo Word (.doc) baixado. Abra para editar.");
+  });
+  document.getElementById("btnCopy").addEventListener("click",function(){
+    var txt=reportText(analyze());
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){toast(L.copied);},
+        function(){fallbackCopy(txt);});
+    } else fallbackCopy(txt);
+  });
+  document.getElementById("btnDownload").addEventListener("click",function(){
+    var blob=new Blob([reportText(analyze())],{type:"text/markdown;charset=utf-8"});
+    var a=document.createElement("a");
+    a.href=URL.createObjectURL(blob);
+    a.download=(state.example?"exemplo-":"")+"diagnostico-"+state.mod+"-"+(state.ident.data||"sem-data")+".md";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+    toast(L.downloaded);
+  });
+  document.getElementById("btnBackEdit").addEventListener("click",function(){
+    document.body.classList.remove("has-print-doc");
+    state.atResults=false; state.swot=null; state.plan=null; saveProgress();
+    document.getElementById("results").style.display="none";
+    document.getElementById("wizard").style.display="block";
+    state.step=totalSteps()-1; renderStep(); scrollTop();
+  });
+  document.getElementById("btnNew").addEventListener("click",function(){
+    document.body.classList.remove("has-print-doc");
+    var mod=state.mod; state=null; showProduct(mod);
+  });
+  var exitEx=document.getElementById("btnExitExample");
+  if(exitEx) exitEx.addEventListener("click",function(){
+    document.body.classList.remove("has-print-doc");
+    var mod=state.mod; state=null; showProduct(mod);
+  });
+}
+function planField(i,key,label,val){
+  return '<label class="field"><span>'+label+'</span>'+
+    '<input type="text" data-plan="'+i+":"+key+'" value="'+esc(val)+'"></label>';
+}
+function fallbackCopy(txt){
+  var ta=document.createElement("textarea"); ta.value=txt;
+  ta.style.position="fixed"; ta.style.opacity="0";
+  document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); toast(L.copied); }
+  catch(e){ toast("Não foi possível copiar automaticamente. Use o botão de baixar o arquivo."); }
+  ta.remove();
+}
+
+
+
+/* ---------- PDF real para assinatura (gerado no aparelho, sem servidor) ---------- */
+function pdfClean(t){
+  return String(t==null?"":t)
+    .replace(/[–—]/g,"-").replace(/[“”]/g,'"').replace(/[‘’]/g,"'")
+    .replace(/•/g,"-").replace(/→/g,"->").replace(/[⚠★✓]/g,"")
+    .replace(/[^\x20-\x7E\xA0-\xFF\n]/g,"");
+}
+function pdfWrap(text,size,bold){
+  var max=Math.max(20,Math.floor(499/(size*(bold?0.55:0.52)))), out=[];
+  String(text).split("\n").forEach(function(para){
+    var words=para.split(/\s+/).filter(Boolean), line="";
+    if(!words.length){ out.push(""); return; }
+    words.forEach(function(w){
+      while(w.length>max){ if(line){out.push(line);line="";} out.push(w.slice(0,max)); w=w.slice(max); }
+      if((line+" "+w).trim().length>max){ out.push(line); line=w; }
+      else line=(line+" "+w).trim();
+    });
+    if(line) out.push(line);
+  });
+  return out;
+}
+function makePdf(an){
+  var m=MODULES[state.mod], id=state.ident, L2=[];
+  function add(text,size,bold,gap){ pdfWrap(pdfClean(text),size,bold).forEach(function(l){
+    L2.push({t:l,size:size,bold:!!bold,gap:gap||0}); gap=0; }); }
+  function blank(h){ L2.push({t:"",size:10,bold:false,gap:h||6}); }
+  var dataFmt=id.data?id.data.split("-").reverse().join("/"):"(não informada)";
+  add(m.norm+" - Diagnóstico situacional",9,false,0);
+  add("Relatório de Diagnóstico - "+m.title,17,true,4);
+  add("Documento estruturado para revisão e assinatura do responsável técnico.",10,false,10);
+  [["Serviço / unidade",id.servico||"(não informado)"],["Município / UF",id.cidade||"(não informado)"],
+   ["Data da avaliação",dataFmt],["Avaliador(a)",id.avaliador||"(não informado)"],
+   ["Responsável técnico",(id.rt||"(não informado)")+(id.registro?" - "+id.registro:"")]]
+   .forEach(function(r){ add(r[0]+": "+r[1],10.5,false,2); });
+  m.triage.forEach(function(q){ add(q.label+": "+(state.triage[q.key]||"(não informado)"),10.5,false,2); });
+  blank(8); add("Resumo",13,true,6);
+  add("Conforme: "+an.counts.c+"  |  Parcialmente conforme: "+an.counts.pc+"  |  Não conforme: "+an.counts.nc+"  |  Não se aplica: "+an.counts.na+"  |  Pendente de verificação in loco: "+an.counts.pend,10.5,false,2);
+  if(an.pct!==null) add("Índice de conformidade geral: "+an.pct+"% (conforme=100, parcial=50, não conforme=0; não se aplica e pendentes fora do cálculo; pendentes restantes: "+an.counts.pend+").",10.5,false,2);
+    an.blocks.forEach(function(b){ add("- "+b.title+": "+(b.pct===null?"-":b.pct+"%")+(b.counts.pend?" ("+b.counts.pend+" pendente(s))":""),10,false,1); });
+  if(an.critical.length){ blank(8); add("Riscos sanitários críticos - ação/bloqueio imediato",13,true,6);
+    an.critical.forEach(function(r){ add("- "+r.item+" ("+r.ref+")",10.5,false,3); }); }
+  blank(8); add("Itens avaliados por bloco",13,true,6);
+  var last="";
+  an.rows.forEach(function(r){
+    if(r.block!==last){ last=r.block; blank(6); add(r.block,11.5,true,4); }
+    add("- "+r.item+(r.crit?" [risco crítico]":""),10.5,false,1);
+    add("    Norma: "+r.ref+"  |  Status: "+L.status[r.status]+"  |  Evidência: "+(r.evidence||"-"),9.5,false,4);
+  });
+  blank(8); add("Matriz SWOT (FOFA) sanitária",13,true,6);
+  [["Forças (interno)",state.swot.forcas],["Fraquezas (interno)",state.swot.fraquezas],
+   ["Oportunidades (externo)",state.swot.oportunidades],["Ameaças (externo)",state.swot.ameacas]]
+   .forEach(function(p){ add(p[0],11,true,3); add(p[1],10.5,false,6); });
+  blank(4); add("Plano de ação 5W3H",13,true,6);
+  if(!state.plan.length) add("Nenhuma ação: sem itens não conformes, parciais ou pendentes.",10.5,false,2);
+  ["0–30 dias","31–90 dias","+90 dias"].forEach(function(hz){
+    var rows=state.plan.filter(function(p){return p.when===hz;});
+    if(!rows.length) return;
+    blank(6); add("Prazo: "+hz,11.5,true,4);
+    rows.forEach(function(p,i){
+      add((i+1)+". "+p.what,10.5,true,2);
+      add("Por quê: "+(p.why||"-")+" | Quem: "+(p.who||"(definir)")+" | Onde: "+(p.where||"-")+" | Quando: "+p.when,9.5,false,1);
+      add("Como: "+(p.how||"(definir)")+" | Quanto custa: "+(p.cost||"(definir)")+" | Como mensurar: "+(p.measure||"-"),9.5,false,5);
+    });
+  });
+  blank(10); add("Termo de ciência e assinaturas",13,true,6);
+  add("Declaro que revisei este relatório, conferi os itens no local e assumo a responsabilidade técnica pelas informações aqui registradas. O representante legal declara ciência do diagnóstico e do plano de ação.",10.5,false,14);
+  add("________________________________________",11,false,4);
+  add("Responsável técnico - assinatura e registro",10.5,false,2);
+  add("Nome: "+(id.rt||"________________________")+(id.registro?" - "+id.registro:"")+"   Local e data: ______________________",10,false,18);
+  add("________________________________________",11,false,4);
+  add("Representante legal - ciência (assinatura/carimbo)",10.5,false,2);
+  add("Nome: ________________________   Local e data: ______________________",10,false,18);
+  add("Ferramenta de apoio criada por Boaz Melo (enfermeiro, RT da UCEM de Marília/SP, consultor em CME e biossegurança) - Instagram @enf.boazmelo. Método de criação original, aberto e gratuito: "+m.repo+". Não substitui inspeção in loco, normas oficiais vigentes nem o julgamento do responsável técnico.",8.5,false,0);
+
+  /* paginação A4 */
+  var pages=[[]], y=792;
+  L2.forEach(function(l){
+    var h=l.size*1.35+l.gap;
+    if(y-h<48){ pages.push([]); y=792; }
+    y-=h; l.y=y; pages[pages.length-1].push(l);
+  });
+  function escPdf(t){ return t.replace(/\\/g,"\\\\").replace(/\(/g,"\\(").replace(/\)/g,"\\)"); }
+  var objs=[];
+  objs[1]="<< /Type /Catalog /Pages 2 0 R >>";
+  var kids=pages.map(function(_,i){ return (5+i*2)+" 0 R"; }).join(" ");
+  objs[2]="<< /Type /Pages /Kids ["+kids+"] /Count "+pages.length+" >>";
+  objs[3]="<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>";
+  objs[4]="<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>";
+  pages.forEach(function(page,i){
+    var stream=page.map(function(l){
+      if(!l.t) return "";
+      return "BT /"+(l.bold?"F2":"F1")+" "+l.size+" Tf 48 "+l.y.toFixed(1)+" Td ("+escPdf(l.t)+") Tj ET";
+    }).filter(Boolean).join("\n");
+    objs[5+i*2]="<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents "+(6+i*2)+" 0 R >>";
+    objs[6+i*2]="<< /Length "+stream.length+" >>\nstream\n"+stream+"\nendstream";
+  });
+  var out="%PDF-1.4\n", offsets=[0];
+  for(var n=1;n<objs.length;n++){ offsets[n]=out.length; out+=n+" 0 obj\n"+objs[n]+"\nendobj\n"; }
+  var xref=out.length;
+  out+="xref\n0 "+objs.length+"\n0000000000 65535 f \n";
+  for(var k=1;k<objs.length;k++) out+=String(offsets[k]).padStart(10,"0")+" 00000 n \n";
+  out+="trailer\n<< /Size "+objs.length+" /Root 1 0 R >>\nstartxref\n"+xref+"\n%%EOF";
+  var bytes=new Uint8Array(out.length);
+  for(var b=0;b<out.length;b++) bytes[b]=out.charCodeAt(b)&0xFF;
+  return new Blob([bytes],{type:"application/pdf"});
+}
+
+/* ---------- Documento formatado (impressão do navegador + Word .doc) ---------- */
+function documentHtml(an){
+  var m=MODULES[state.mod], id=state.ident;
+  var accent = state.mod==="odonto" ? "#b7791f" : "#047857";
+  var dataFmt = id.data ? id.data.split("-").reverse().join("/") : "(não informada)";
+  var th='style="border:1px solid #999;padding:6px 8px;background:#f0f0f0;text-align:left;font-size:10pt"';
+  var td='style="border:1px solid #999;padding:6px 8px;vertical-align:top;font-size:10pt"';
+  var h2='style="font-size:14pt;color:'+accent+';margin:22px 0 8px;border-bottom:2px solid '+accent+';padding-bottom:4px"';
+  var h3='style="font-size:11.5pt;margin:16px 0 6px"';
+  var tbl='style="border-collapse:collapse;width:100%;margin:8px 0"';
+  var out='<div style="font-family:Arial,Helvetica,sans-serif;color:#111;line-height:1.45;max-width:760px;margin:0 auto">';
+  out+='<p style="font-size:9pt;color:#555;margin:0">'+esc(m.norm)+' · Diagnóstico situacional</p>';
+  out+='<h1 style="font-size:19pt;margin:4px 0 2px;color:'+accent+'">Relatório de Diagnóstico — '+esc(m.title)+'</h1>';
+  out+='<p style="font-size:10.5pt;color:#333;margin:0 0 12px">Documento estruturado para revisão e assinatura do responsável técnico.</p>';
+  out+='<table '+tbl+'>';
+  [["Serviço / unidade",id.servico||"(não informado)"],["Município / UF",id.cidade||"(não informado)"],
+   ["Data da avaliação",dataFmt],["Avaliador(a)",id.avaliador||"(não informado)"],
+   ["Responsável técnico",(id.rt||"(não informado)")+(id.registro?" — "+id.registro:"")]]
+   .forEach(function(r){ out+='<tr><th '+th+' width="34%">'+esc(r[0])+'</th><td '+td+'>'+esc(r[1])+'</td></tr>'; });
+  m.triage.forEach(function(q){
+    out+='<tr><th '+th+'>'+esc(q.label)+'</th><td '+td+'>'+esc(state.triage[q.key]||"(não informado)")+'</td></tr>';
+  });
+  out+='</table>';
+  out+='<h2 '+h2+'>Resumo</h2><p style="font-size:10.5pt">Conforme: <b>'+an.counts.c+'</b> · Parcialmente conforme: <b>'+an.counts.pc+'</b> · Não conforme: <b>'+an.counts.nc+'</b> · Não se aplica: <b>'+an.counts.na+'</b> · Pendente de verificação in loco: <b>'+an.counts.pend+'</b>.</p>';
+  if(an.pct!==null){ out+='<p style="font-size:10.5pt">Índice de conformidade geral: <b>'+an.pct+'%</b> (conforme=100, parcial=50, não conforme=0; “não se aplica” e pendentes fora do cálculo; pendentes restantes: '+an.counts.pend+').</p><ul>';
+    an.blocks.forEach(function(b){ out+='<li style="font-size:10.5pt">'+esc(b.title)+': <b>'+(b.pct===null?"—":b.pct+"%")+'</b>'+(b.counts.pend?" ("+b.counts.pend+" pendente(s))":"")+'</li>'; });
+    out+='</ul>'; }
+  if(an.critical.length){
+    out+='<h2 '+h2+'>Riscos sanitários críticos — ação/bloqueio imediato</h2><ul>';
+    an.critical.forEach(function(r){ out+='<li style="font-size:10.5pt">'+esc(r.item)+' ('+esc(r.ref)+')</li>'; });
+    out+='</ul>';
+  }
+  out+='<h2 '+h2+'>Itens avaliados por bloco</h2>';
+  var last="";
+  an.rows.forEach(function(r,i){
+    if(r.block!==last){ last=r.block;
+      out+='<h3 '+h3+'>'+esc(r.block)+'</h3><table '+tbl+'><tr><th '+th+' width="42%">Item avaliado</th><th '+th+'>Norma</th><th '+th+'>Status</th><th '+th+'>Evidência</th></tr>';
+    }
+    out+='<tr><td '+td+'>'+esc(r.item)+(r.crit?' <b>[risco crítico]</b>':"")+'</td><td '+td+'>'+esc(r.ref)+'</td><td '+td+'><b>'+esc(L.status[r.status])+'</b></td><td '+td+'>'+esc(r.evidence||"—")+'</td></tr>';
+    if(i===an.rows.length-1||an.rows[i+1].block!==r.block) out+='</table>';
+  });
+  out+='<h2 '+h2+'>Matriz SWOT (FOFA) sanitária</h2><table '+tbl+'>';
+  [["Forças (interno)",state.swot.forcas],["Fraquezas (interno)",state.swot.fraquezas],
+   ["Oportunidades (externo)",state.swot.oportunidades],["Ameaças (externo)",state.swot.ameacas]]
+   .forEach(function(p){
+     out+='<tr><th '+th+' width="26%">'+esc(p[0])+'</th><td '+td+'>'+esc(p[1]).replace(/\n/g,"<br>")+'</td></tr>';
+   });
+  out+='</table>';
+  out+='<h2 '+h2+'>Plano de ação 5W3H</h2>';
+  if(!state.plan.length) out+='<p style="font-size:10.5pt">Nenhuma ação: sem itens não conformes, parciais ou pendentes.</p>';
+  ["0–30 dias","31–90 dias","+90 dias"].forEach(function(hz){
+    var rows=state.plan.filter(function(p){return p.when===hz;});
+    if(!rows.length) return;
+    out+='<h3 '+h3+'>Prazo: '+esc(hz)+'</h3>';
+    rows.forEach(function(p,i){
+      out+='<table '+tbl+'><tr><th '+th+' colspan="2">'+(i+1)+'. '+esc(p.what)+'</th></tr>';
+      [["Por quê (Why)",p.why],["Quem (Who)",p.who||"(definir)"],["Onde (Where)",p.where||"—"],
+       ["Quando (When)",p.when],["Como (How)",p.how||"(definir)"],
+       ["Quanto custa (How much)",p.cost||"(definir)"],["Como mensurar (How to measure)",p.measure||"—"]]
+       .forEach(function(r){ out+='<tr><th '+th+' width="30%">'+esc(r[0])+'</th><td '+td+'>'+esc(r[1])+'</td></tr>'; });
+      out+='</table>';
+    });
+  });
+  out+='<h2 '+h2+'>Termo de ciência e assinaturas</h2>';
+  out+='<p style="font-size:10.5pt">Declaro que revisei este relatório, conferi os itens no local e assumo a responsabilidade técnica pelas informações aqui registradas. O representante legal declara ciência do diagnóstico e do plano de ação.</p>';
+  out+='<table style="width:100%;margin-top:44px" cellspacing="0"><tr>';
+  out+='<td style="width:48%;border-top:1.5px solid #111;padding-top:6px;font-size:10pt">Responsável técnico — assinatura e registro<br>Nome: '+esc(id.rt||"________________________")+(id.registro?" · "+esc(id.registro):"")+'<br>Local e data: ______________________</td>';
+  out+='<td style="width:4%"></td>';
+  out+='<td style="width:48%;border-top:1.5px solid #111;padding-top:6px;font-size:10pt">Representante legal — ciência (assinatura/carimbo)<br>Nome: ________________________<br>Local e data: ______________________</td>';
+  out+='</tr></table>';
+  out+='<p style="font-size:8.5pt;color:#555;margin-top:28px;border-top:1px solid #bbb;padding-top:8px">Ferramenta de apoio criada por Boaz Melo (enfermeiro, RT da UCEM de Marília/SP, consultor em CME e biossegurança) — Instagram @enf.boazmelo. Método de criação original, aberto e gratuito: '+esc(m.repo)+'. Não substitui inspeção in loco, normas oficiais vigentes nem o julgamento do responsável técnico.</p>';
+  out+='</div>';
+  return out;
+}
+
+/* ---------- Relatório em texto (copiar / baixar) ---------- */
+function reportText(an){
+  var m=MODULES[state.mod], id=state.ident, out=[];
+  out.push("# Relatório de Diagnóstico — "+m.title+" ("+m.norm+")","");
+  out.push("- Serviço/unidade: "+(id.servico||"(não informado)"));
+  out.push("- Município/UF: "+(id.cidade||"(não informado)"));
+  out.push("- Data da avaliação: "+(id.data?id.data.split("-").reverse().join("/"):"(não informada)"));
+  out.push("- Avaliador(a): "+(id.avaliador||"(não informado)"));
+  out.push("- Responsável técnico: "+(id.rt||"(não informado)")+(id.registro?" — "+id.registro:""));
+  m.triage.forEach(function(q){ out.push("- "+q.label+": "+(state.triage[q.key]||"(não informado)")); });
+  out.push("","## Resumo",
+    "- Conforme: "+an.counts.c+" · Parcialmente conforme: "+an.counts.pc+
+    " · Não conforme: "+an.counts.nc+" · Não se aplica: "+an.counts.na+
+    " · Pendente de verificação in loco: "+an.counts.pend);
+  if(an.pct!==null) out.push("- Índice de conformidade geral: "+an.pct+"% (conforme=100, parcial=50, não conforme=0; não se aplica e pendentes fora do cálculo; pendentes restantes: "+an.counts.pend+")");
+  an.blocks.forEach(function(b){ out.push("- "+b.title+": "+(b.pct===null?"—":b.pct+"%")+(b.counts.pend?" ("+b.counts.pend+" pendente(s))":"")); });
+  if(an.critical.length){ out.push("","## ⚠ Riscos sanitários críticos (ação/bloqueio imediato)");
+    an.critical.forEach(function(r){ out.push("- "+r.item+" ("+r.ref+")"); }); }
+  var last="";
+  an.rows.forEach(function(r){
+    if(r.block!==last){ last=r.block; out.push("","## "+r.block,"",
+      "| Item avaliado | Norma | Status | Evidência |","|---|---|---|---|"); }
+    out.push("| "+r.item.replace(/\|/g,"/")+" | "+r.ref+" | "+L.status[r.status]+" | "+
+      (r.evidence?r.evidence.replace(/\|/g,"/").replace(/\n/g," "):"—")+" |");
+  });
+  out.push("","## Matriz SWOT (FOFA) sanitária","",
+    "### Forças",state.swot.forcas,"","### Fraquezas",state.swot.fraquezas,"",
+    "### Oportunidades",state.swot.oportunidades,"","### Ameaças",state.swot.ameacas);
+  out.push("","## Plano de ação 5W3H");
+  if(!state.plan.length) out.push("","Nenhuma ação: sem itens não conformes, parciais ou pendentes.");
+  ["0–30 dias","31–90 dias","+90 dias"].forEach(function(h){
+    var rows=state.plan.filter(function(p){return p.when===h;});
+    if(!rows.length) return;
+    out.push("","### Prazo: "+h);
+    rows.forEach(function(p,i){
+      out.push("","**"+(i+1)+". "+p.what+"**",
+        "- Por quê: "+(p.why||"—"),"- Quem: "+(p.who||"(definir)"),
+        "- Onde: "+(p.where||"—"),"- Quando: "+p.when,
+        "- Como: "+(p.how||"(definir)"),"- Quanto custa: "+(p.cost||"(definir)"),
+        "- Como mensurar: "+(p.measure||"—"));
+    });
+  });
+  out.push("","---",
+    "Termo de ciência: documento estruturado para revisão e assinatura do responsável técnico e ciência do representante legal.",
+    "Responsável técnico: ______________________  Registro: __________  Data: ____/____/______",
+    "Representante legal: ______________________  Data: ____/____/______","",
+    "Ferramenta de apoio criada por Boaz Melo (enfermeiro, RT da UCEM de Marília/SP) — Instagram @enf.boazmelo.",
+    "Não substitui inspeção in loco, normas oficiais vigentes nem o julgamento do responsável técnico.",
+    "Repositório: "+m.repo);
+  return out.join("\n");
+}
+
+/* ---------- Navegação: dois produtos, páginas próprias ---------- */
+var PRODUCT_PAGES = {
+  odonto:{view:"view-odonto", hash:"#/odontologico",
+    title:"Diagnóstico Odontológico RDC 1.002/2025 — Consultório Odontológico | Boaz Melo",
+    bar:"Odontológico · RDC 1.002/2025"},
+  cme:{view:"view-cme", hash:"#/cme",
+    title:"Diagnóstico Situacional de CME — Auditoria CME RDC 15/2012 | Boaz Melo",
+    bar:"CME · RDC 15/2012"}
+};
+function hideAllViews(){
+  ["view-chooser","view-odonto","view-cme","appMain"].forEach(function(id){
+    document.getElementById(id).hidden=true;
+  });
+}
+function showChooser(){
+  hideAllViews(); document.body.removeAttribute("data-product");
+  document.getElementById("view-chooser").hidden=false;
+  document.title="Diagnóstico Odontológico (RDC 1.002) e Diagnóstico de CME (RDC 15) — Ferramentas Gratuitas | Boaz Melo";
+  scrollTop();
+}
+function renderResume(mod){
+  var box=document.getElementById("resume-"+mod); if(!box) return;
+  var d=loadProgress(mod);
+  if(!hasProgress(d)){ box.hidden=true; box.innerHTML=""; return; }
+  var answered=Object.keys(d.answers||{}).filter(function(k){return d.answers[k].status;}).length;
+  var when=d.savedAt?new Date(d.savedAt).toLocaleString("pt-BR"):"";
+  box.hidden=false;
+  box.innerHTML="<h3>Você tem um diagnóstico em andamento</h3>"+
+    '<p class="muted" style="margin:4px 0 0">'+(d.ident&&d.ident.servico?esc(d.ident.servico)+" · ":"")+
+    answered+" item(ns) respondido(s)"+(when?" · salvo em "+esc(when):"")+
+    ". O progresso fica salvo neste aparelho.</p>"+
+    '<div class="navrow"><button type="button" class="btn btn-primary" data-resume="'+mod+'">Continuar de onde parei →</button>'+
+    '<button type="button" class="btn btn-danger-ghost" data-clear="'+mod+'">Limpar e recomeçar</button></div>';
+  box.querySelector("[data-resume]").addEventListener("click",function(){ startWizard(mod,true); });
+  box.querySelector("[data-clear]").addEventListener("click",function(){
+    clearProgress(mod); renderResume(mod); toast("Progresso apagado. Você pode começar do zero.");
+  });
+}
+function showProduct(mod){
+  hideAllViews(); document.body.dataset.product=mod;
+  document.getElementById(PRODUCT_PAGES[mod].view).hidden=false;
+  renderResume(mod);
+  document.title=PRODUCT_PAGES[mod].title;
+  if(location.hash!==PRODUCT_PAGES[mod].hash) history.replaceState(null,"",PRODUCT_PAGES[mod].hash);
+  scrollTop();
+}
+function routeFromHash(){
+  var h=location.hash;
+  if(h.indexOf("odontologico")>-1) showProduct("odonto");
+  else if(h.indexOf("cme")>-1) showProduct("cme");
+  else showChooser();
+}
+window.addEventListener("hashchange",routeFromHash);
+function openApp(mod){
+  hideAllViews(); document.body.dataset.product=mod;
+  document.getElementById("productBarName").textContent=PRODUCT_PAGES[mod].bar;
+  document.getElementById("appMain").hidden=false;
+  document.getElementById("critAlert").style.display="none";
+}
+function startWizard(mod,resume){
+  var saved=resume?loadProgress(mod):null;
+  state=(saved&&hasProgress(saved))?stateFromSaved(saved):newState(mod);
+  openApp(mod);
+  if(state.atResults){
+    document.getElementById("wizard").style.display="none";
+    var res=document.getElementById("results"); res.style.display="block";
+    renderResults();
+  }else{
+    document.getElementById("results").style.display="none";
+    document.getElementById("wizard").style.display="block";
+    renderStep();
+  }
+  scrollTop();
+}
+function buildExample(mod){
+  var m=MODULES[mod], st=newState(mod); st.example=true; st.atResults=true;
+  st.ident = mod==="odonto"
+    ? {servico:"EXEMPLO FICTÍCIO — Clínica Odontológica Exemplo",cidade:"Cidade Exemplo/SP",data:"2026-12-01",avaliador:"Ana Exemplo (ASB)",rt:"Dr. Exemplo Fictício",registro:"CRO-SP 00000 (fictício)"}
+    : {servico:"EXEMPLO FICTÍCIO — CME do Hospital Exemplo",cidade:"Cidade Exemplo/SP",data:"2026-12-01",avaliador:"Enf. Exemplo Fictícia",rt:"Enf. Exemplo Fictícia",registro:"COREN-SP 000000 (fictício)"};
+  m.triage.forEach(function(q){ st.triage[q.key]=q.options[0]; });
+  var pattern=["c","c","pc","c","nc","c","pc","c","c","na","c","pend"];
+  var idx=0;
+  m.blocks.forEach(function(block,bi){
+    block.items.forEach(function(item,ii){
+      var status=pattern[idx++%pattern.length];
+      if(item.crit && idx===7) status="nc"; /* mostra o alerta de risco crítico */
+      st.answers[bi+"-"+ii]={status:status,
+        evidence:"Evidência fictícia do exemplo: verificado no local (caso inventado)."};
+    });
+  });
+  return st;
+}
+document.querySelectorAll("[data-start]").forEach(function(btn){
+  btn.addEventListener("click",function(ev){
+    ev.preventDefault();
+    startWizard(btn.dataset.start,true);
+  });
+});
+document.querySelectorAll("[data-example]").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    var mod=btn.dataset.example;
+    state=buildExample(mod);
+    openApp(mod);
+    document.getElementById("wizard").style.display="none";
+    var res=document.getElementById("results"); res.style.display="block";
+    renderResults(); scrollTop();
+    toast("Exemplo fictício — seu preenchimento real continua salvo.");
+  });
+});
+document.getElementById("btnNext").addEventListener("click",function(){
+  collectStep();
+  if(state.step<totalSteps()-1){ state.step++; renderStep(); scrollTop(); }
+  else{
+    state.atResults=true; saveProgress();
+    document.getElementById("wizard").style.display="none";
+    var res=document.getElementById("results");
+    res.style.display="block"; renderResults(); scrollTop();
+  }
+});
+document.getElementById("btnBack").addEventListener("click",function(){
+  collectStep();
+  if(state.step>0){ state.step--; renderStep(); scrollTop(); }
+});
+document.getElementById("btnQuit").addEventListener("click",function(){
+  collectStep();
+  var mod=state.mod; state=null; showProduct(mod);
+  toast("Progresso salvo neste aparelho. Continue quando quiser.");
+});
+routeFromHash();
+</script>
+</body>
+</html>
