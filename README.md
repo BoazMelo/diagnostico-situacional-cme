@@ -8,9 +8,17 @@
 
 > **Skill de Agente de IA para elaboração de Diagnóstico Situacional, Auditoria Interna e Plano de Ação 5W3H em Centros de Material e Esterilização (CME).**
 
-Desenvolvida para **Enfermeiros Responsáveis Técnicos (RTs)**, auditores da qualidade, gestores de saúde e consultores, esta skill transforma anotações brutas de visitas técnicas em documentos auditáveis, com lastro normativo brasileiro e respaldo ético-legal para transição de responsabilidade técnica ou inspeções sanitárias.
+Desenvolvida para **Enfermeiros Responsáveis Técnicos (RTs)**, auditores da qualidade, gestores de saúde e consultores, esta skill transforma anotações brutas de visitas técnicas em documentos estruturados e revisáveis, com referências normativas brasileiras, para apoiar a transição de responsabilidade técnica ou a preparação para inspeções sanitárias.
 
 Funciona em **qualquer modelo de CME**: hospitalar, ambulatorial, clínica cirúrgica/odontológica ou central municipal (com rede de unidades satélites).
+
+## 👤 Autor e contato
+
+**Boaz Melo** — enfermeiro, Responsável Técnico da UCEM (Unidade Central de Esterilização de Materiais) de Marília/SP e consultor em CME e biossegurança para consultórios.
+
+📷 Instagram (contato preferencial): [@enf.boazmelo](https://www.instagram.com/enf.boazmelo/)
+
+Se esta ferramenta ajudar no seu serviço, deixe uma ⭐ no repositório — isso ajuda outros profissionais a encontrá-la.
 
 ---
 
@@ -20,7 +28,7 @@ Ao assumir a Responsabilidade Técnica de uma CME, o enfermeiro precisa registra
 
 Esta skill une dois mundos:
 * **Conformidade Regulatória + Performance Operacional:** não olha apenas se a norma é cumprida, mas também identifica gargalos de fluxo, retrabalho e capacidade instalada.
-* **Engenharia de Auditoria (Zero Alucinação):** o agente é estritamente proibido de inventar achados. Tudo o que não foi relatado na visita é registrado como *"Pendente de verificação in loco"*.
+* **Trava anti-invenção:** o agente é instruído a não inventar achados. Tudo o que não foi relatado na visita é registrado como *"Pendente de verificação in loco"*.
 
 ---
 
@@ -41,7 +49,7 @@ A lógica de auditoria embutida no `SKILL.md` cruza os achados de campo com:
 ```text
 [ Módulo 1: Triagem ] ──▶ [ Módulo 2: Auditoria ] ──▶ [ Módulo 3: Rigor ] ──▶ [ Módulo 4: Entregáveis ]
   • Classe I ou II          • Eixo A: 6 Blocos RDC 15   • Fato → Norma → C/PC/NC  • Relatório + Termo de Ciência
-  • Porte / Modelo          • Eixo B: Performance       • Zero Alucinação         • Matriz SWOT (FOFA)
+  • Porte / Modelo          • Eixo B: Performance       • Anti-invenção         • Matriz SWOT (FOFA)
   • Objetivo da visita      • Fluxo unidirecional       • Priorização por Risco   • Plano de Ação 5W3H
 ```
 
@@ -67,8 +75,8 @@ Calibra automaticamente o rigor das exigências conforme:
 * **Trava de evidência:** Itens não informados pelo usuário nunca são presumidos — recebem o status `Pendente de verificação in loco`.
 * **Priorização:** Separação imediata entre **Risco Sanitário Crítico** (ação/bloqueio imediato) e melhorias estruturais ou de fluxo.
 
-### Módulo 4 — Entregáveis Prontos para Protocolo
-1. **Relatório de Diagnóstico Situacional** estruturado por bloco, com **Termo de Ciência Formal para assinatura do Representante Legal** (respaldo COFEN 727/2023).
+### Módulo 4 — Entregáveis Estruturados para Revisão do RT
+1. **Relatório de Diagnóstico Situacional** estruturado por bloco, com **Termo de Ciência Formal para assinatura do Representante Legal** (referência: COFEN 727/2023).
 2. **Matriz SWOT (FOFA)** executiva do serviço.
 3. **Plano de Ação 5W3H** segmentado em horizontes: **Imediato (0–30 dias)**, **Curto/Médio Prazo (31–90 dias)** e **Longo Prazo (+90 dias)**.
 
@@ -81,7 +89,8 @@ diagnostico-situacional-cme/
 ├── SKILL.md          # Definição completa da skill (instruções, regras de rigor e templates)
 ├── README.md         # Documentação do projeto
 ├── LICENSE           # Licença MIT
-└── examples/         # (Opcional) Exemplos de entradas brutas e relatórios gerados
+└── diagnostico-situacional-cme/
+    └── exemplo_pr_tico_diagn_stico_cme_classe_ii.md  # Exemplo prático de execução
 ```
 
 ---
@@ -92,8 +101,9 @@ diagnostico-situacional-cme/
 Clone o repositório ou copie a pasta para o diretório de skills do seu agente:
 
 ```bash
-git clone https://github.com/seu-usuario/diagnostico-situacional-cme.git
-cp -r diagnostico-situacional-cme ~/.claude/skills/
+git clone https://github.com/BoazMelo/diagnostico-situacional-cme.git
+mkdir -p ~/.claude/skills/diagnostico-situacional-cme
+cp diagnostico-situacional-cme/SKILL.md ~/.claude/skills/diagnostico-situacional-cme/
 ```
 
 ### Opção 2: Uso direto em Chats de IA (Gemini, ChatGPT, Claude)
@@ -112,7 +122,7 @@ cp -r diagnostico-situacional-cme ~/.claude/skills/
 * Enquadramento automático em **CME Classe II / Assunção de RT**.
 * Tabela de achados classificados (`C`, `PC`, `NC`, `Pendente`) com a citação dos artigos da **RDC 15/2012** e **COFEN 727/2023**.
 * Alerta de **Risco Sanitário Crítico** para a frequência do indicador biológico, ausência de qualificação térmica e processamento de canulados sem conector adequado.
-* **Matriz SWOT** + **Plano de Ação 5W3H** priorizado por prazo + **Termo de Ciência** pronto para protocolar junto à diretoria.
+* **Matriz SWOT** + **Plano de Ação 5W3H** priorizado por prazo + **Termo de Ciência** estruturado para revisão, assinatura e protocolo pelo RT junto à diretoria.
 
 ---
 
@@ -135,3 +145,11 @@ Contribuições de enfermeiros de CME, engenheiros clínicos, auditores e desenv
 ## 📄 Licença
 
 Distribuído sob a licença **MIT**. Consulte o arquivo `LICENSE` para mais informações.
+
+## 🌎 English summary
+
+Open AI skill (in Brazilian Portuguese) for situational diagnosis, internal audit, SWOT analysis and a 5W3H action plan for Sterile Processing Departments (SPD/CSSD), based on Brazilian regulations (ANVISA RDC 15/2012 and COFEN Resolution 727/2023). It turns technical-visit notes into structured, reviewable documents and flags anything not reported as "pending on-site verification" instead of assuming compliance. A full English version is planned. If it helps you, please star ⭐ this repository.
+
+## Ferramenta online gratuita
+
+Use direto no celular, sem instalar nada: https://boazmelo.github.io/
